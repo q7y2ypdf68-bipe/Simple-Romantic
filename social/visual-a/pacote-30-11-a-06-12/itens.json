@@ -1,0 +1,92 @@
+[
+ {
+  "id": "aniversario-30-11",
+  "foto": "social/fotos-28-11/aniversario.jpg",
+  "pos": "50% 20%",
+  "kicker": "Aniversário de namoro",
+  "titulo": "<b>10</b> formas de celebrar <em>com carinho</em>",
+  "slides": [
+   {
+    "k": "Em casa",
+    "t": "Mural de <em>polaroids</em>",
+    "s": "Uma foto por ano juntos, com uma frase curta embaixo de cada uma."
+   },
+   {
+    "k": "Na rua",
+    "t": "Voltem ao lugar do <em>primeiro encontro</em>",
+    "s": "Nem que seja só para um café. O que vale é revisitar a história."
+   },
+   {
+    "k": "Só com um gesto",
+    "t": "Uma lista: <em>10 coisas que aprendi a amar</em>",
+    "s": "Escreva num bilhete e esconda onde o outro vai achar durante o dia."
+   }
+  ],
+  "cta": {
+   "k": "Para guardar",
+   "t": "Escolha <em>uma</em> e faça este mês",
+   "s": "As 10 ideias completas estão no artigo.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "gestos-01-12",
+  "foto": "social/fotos-28-11/gestos-cha.jpg",
+  "pos": "50% 20%",
+  "kicker": "Afeto cotidiano",
+  "titulo": "Pequenos gestos de carinho: <em>10 de 5 minutos</em>",
+  "slides": [
+   {
+    "k": "Gesto 1",
+    "t": "Deixar o <em>café pronto</em> antes de o outro acordar",
+    "s": "Cinco minutos de cuidado que o dia inteiro lembra."
+   },
+   {
+    "k": "Gesto 2",
+    "t": "Ler <em>lado a lado</em>, com os pés encostados",
+    "s": "Sem conversa, sem celular. Só companhia."
+   },
+   {
+    "k": "Gesto 3",
+    "t": "Um abraço de <em>dez segundos</em>",
+    "s": "Sem pressa de soltar. É mais longo do que parece."
+   }
+  ],
+  "cta": {
+   "k": "Para salvar",
+   "t": "Marque quem merece <em>um destes hoje</em>",
+   "s": "Os 10 gestos estão no artigo.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "domingo-06-12",
+  "foto": "social/fotos-28-11/domingo-parque.jpg",
+  "pos": "50% 20%",
+  "kicker": "Ideias para casais",
+  "titulo": "Domingo em casal: <em>10 planos simples</em>",
+  "slides": [
+   {
+    "k": "Para sair",
+    "t": "Passeio de outono com <em>uma garrafa térmica</em>",
+    "s": "O parque mais perto serve. Levem chá ou café."
+   },
+   {
+    "k": "Para ficar",
+    "t": "Brunch tardio com a <em>mesa posta</em>",
+    "s": "Como se fosse restaurante, só que na cozinha de vocês."
+   },
+   {
+    "k": "Para conversar",
+    "t": "Dez minutos <em>sem celular</em>",
+    "s": "Cada um conta uma coisa boa da semana."
+   }
+  ],
+  "cta": {
+   "k": "Para o próximo domingo",
+   "t": "Salve e <em>escolha um</em>",
+   "s": "Os 10 planos completos estão no artigo.",
+   "botao": "Link na bio"
+  }
+ }
+]
