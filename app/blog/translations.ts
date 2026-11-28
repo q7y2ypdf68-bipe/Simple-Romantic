@@ -38,6 +38,9 @@ export const articleTranslations = [
   { pt: "conselho-da-semana-peca-o-que-precisa-sem-rodeios", es: "consejo-semanal-pide-lo-que-necesitas-sin-rodeos", en: "weekly-tip-ask-for-what-you-need-plainly" },
   { pt: "presente-de-natal-barato-para-casal-12-ideias", es: "regalo-de-navidad-barato-para-pareja-12-ideas", en: "cheap-christmas-gift-for-couples-12-ideas" },
   { pt: "conto-o-cafe-que-esfriava-sozinho", es: "cuento-el-cafe-que-se-enfriaba-solo", en: "story-the-coffee-that-went-cold-on-its-own" },
+  { pt: "domingo-em-casal-10-planos-simples-para-hoje", es: "domingo-en-pareja-10-planes-sencillos-para-hoy", en: "sunday-for-couples-10-simple-plans-for-today" },
+  { pt: "formas-de-celebrar-aniversario-de-namoro-10-ideias-com-carinho", es: "formas-de-celebrar-un-aniversario-en-pareja-10-ideas-con-carino", en: "ways-to-celebrate-an-anniversary-10-heartfelt-ideas" },
+  { pt: "pequenos-gestos-de-carinho-em-casal-10-que-levam-5-minutos", es: "pequenos-gestos-de-carino-en-pareja-10-que-llevan-5-minutos", en: "small-acts-of-affection-for-couples-10-that-take-5-minutes" },
 ] as const;
 
 type Lang = "pt" | "es" | "en";
