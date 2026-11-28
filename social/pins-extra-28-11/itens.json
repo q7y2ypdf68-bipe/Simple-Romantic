@@ -1,0 +1,134 @@
+[
+ {
+  "id": "extra-01-pt-conto",
+  "foto": "social/fotos-28-11/conto-cafe.jpg",
+  "pos": "50% 30%",
+  "kicker": "Conto romântico",
+  "titulo": "O café que <em>esfriava sozinho</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-02-es-conto",
+  "foto": "social/fotos-28-11/conto-cafe.jpg",
+  "pos": "50% 30%",
+  "kicker": "Cuento romántico",
+  "titulo": "El café que <em>se enfriaba solo</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-03-en-conto",
+  "foto": "social/fotos-28-11/conto-cafe.jpg",
+  "pos": "50% 30%",
+  "kicker": "Short love story",
+  "titulo": "The coffee that <em>went cold on its own</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-04-pt-dom",
+  "foto": "social/fotos-28-11/domingo-parque.jpg",
+  "pos": "50% 30%",
+  "kicker": "Ideias para casais",
+  "titulo": "Domingo em casal: <em>10 planos simples</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-05-es-dom",
+  "foto": "social/fotos-28-11/domingo-parque.jpg",
+  "pos": "50% 30%",
+  "kicker": "Ideas para parejas",
+  "titulo": "Domingo en pareja: <em>10 planes sencillos</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-06-en-dom",
+  "foto": "social/fotos-28-11/domingo-parque.jpg",
+  "pos": "50% 30%",
+  "kicker": "Ideas for couples",
+  "titulo": "Sunday for couples: <em>10 simple plans</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-07-pt-ani",
+  "foto": "social/fotos-28-11/aniversario.jpg",
+  "pos": "50% 30%",
+  "kicker": "Aniversário de namoro",
+  "titulo": "Formas de celebrar <em>um aniversário</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-08-es-ani",
+  "foto": "social/fotos-28-11/aniversario.jpg",
+  "pos": "50% 30%",
+  "kicker": "Aniversario en pareja",
+  "titulo": "Formas de celebrar <em>un aniversario</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-09-en-ani",
+  "foto": "social/fotos-28-11/aniversario.jpg",
+  "pos": "50% 30%",
+  "kicker": "Anniversary ideas",
+  "titulo": "Ways to celebrate <em>an anniversary</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-10-pt-ges",
+  "foto": "social/fotos-28-11/gestos-cha.jpg",
+  "pos": "50% 30%",
+  "kicker": "Afeto cotidiano",
+  "titulo": "Pequenos gestos de carinho: <em>10 de 5 minutos</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-11-es-ges",
+  "foto": "social/fotos-28-11/gestos-cha.jpg",
+  "pos": "50% 30%",
+  "kicker": "Afecto cotidiano",
+  "titulo": "Pequeños gestos de cariño: <em>10 de 5 minutos</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "extra-12-en-ges",
+  "foto": "social/fotos-28-11/gestos-cha.jpg",
+  "pos": "50% 30%",
+  "kicker": "Everyday affection",
+  "titulo": "Small acts of affection: <em>10 that take 5 minutes</em>",
+  "fs": 0.085,
+  "formatos": [
+   "pin"
+  ]
+ }
+]
