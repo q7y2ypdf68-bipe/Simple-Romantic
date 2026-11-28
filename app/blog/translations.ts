@@ -37,6 +37,7 @@ export const articleTranslations = [
   { pt: "conto-o-cartao-postal-que-chegou-atrasado", es: "cuento-la-postal-que-llego-tarde", en: "story-the-postcard-that-arrived-late" },
   { pt: "conselho-da-semana-peca-o-que-precisa-sem-rodeios", es: "consejo-semanal-pide-lo-que-necesitas-sin-rodeos", en: "weekly-tip-ask-for-what-you-need-plainly" },
   { pt: "presente-de-natal-barato-para-casal-12-ideias", es: "regalo-de-navidad-barato-para-pareja-12-ideas", en: "cheap-christmas-gift-for-couples-12-ideas" },
+  { pt: "conto-o-cafe-que-esfriava-sozinho", es: "cuento-el-cafe-que-se-enfriaba-solo", en: "story-the-coffee-that-went-cold-on-its-own" },
 ] as const;
 
 type Lang = "pt" | "es" | "en";

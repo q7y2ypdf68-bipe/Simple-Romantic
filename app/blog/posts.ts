@@ -1391,6 +1391,26 @@ export const blogPosts: BlogPost[] = [
       {"heading":"Como escolher bem","paragraphs":["Pense no que a pessoa comentou nos últimos meses e no que ela raramente compra para si. Combinem um limite de valor antes, se preferirem, e capriche na embalagem e na entrega: um bilhete curto faz diferença."],"paragraphLink":{"before":"Para mais ideias de gestos que cabem no bolso, veja ","linkText":"25 pequenos gestos de amor","href":"/blog/pequenos-gestos-de-amor","after":"."}},
     ],
   },
+  {
+    slug: "conto-o-cafe-que-esfriava-sozinho",
+    title: "O café que esfriava sozinho",
+    excerpt: "Um conto sobre um casal que tomava café cada um no seu canto e reaprendeu a começar o dia junto, com dez minutos e uma xícara.",
+    category: "CONTOS",
+    series: "CONTOS",
+    contentNotice: {"label": "CONTO FICTÍCIO", "text": "Esta história é uma obra de ficção. Personagens e acontecimentos foram criados para esta publicação."},
+    image: "/images/blog/45-conto-cafe-esfriava.webp",
+    imageAlt: "Casal adulto sorrindo um para o outro numa mesa de varanda, com duas xícaras de café ao sol da manhã",
+    published: "29 de novembro de 2026",
+    publishedIso: "2026-11-29",
+    readTime: "5 min de leitura",
+    intro: ["Marta e Davi moravam juntos havia seis anos e já tinham perdido a conta de quando o café da manhã virou uma corrida. Ela tomava de pé, olhando o celular. Ele levava a xícara para o escritório e esquecia no canto da mesa, onde o café esfriava sozinho.", "Não brigavam. Só passavam o começo do dia a dois metros de distância, cada um dentro do seu mundo."],
+    sections: [
+      {"heading": "Dois cafés, dois cantos", "paragraphs": ["Numa quinta-feira, Marta achou na pia a xícara de Davi, ainda cheia e fria. Sentiu uma pontada que não soube nomear. Não era raiva. Era saudade de alguém que estava na sala ao lado.", "Ficou um tempo olhando a xícara. Lembrou de uma época em que um não saía de casa sem o outro ter terminado o café, em que o pão queimava porque a conversa não deixava ninguém prestar atenção na torradeira."]},
+      {"heading": "A mesa pequena", "paragraphs": ["Na sexta, ela acordou dez minutos antes e botou duas xícaras na mesa pequena da varanda, a que ninguém usava. Escreveu num guardanapo: \"Dez minutos. Sem celular. Só café.\" Deixou ao lado da xícara dele.", "Davi apareceu de pijama, leu o guardanapo e riu, meio sem jeito. Sentou. Os primeiros minutos foram estranhos, cheios de silêncio e de vontade de olhar o telefone. Então ele disse: \"Lembra que a gente fazia isso no começo?\" E Marta lembrou: o pão queimado, o rádio baixinho, a conversa sem pressa."]},
+      {"heading": "O que voltou", "paragraphs": ["Em dez minutos descobriram que já não sabiam as pequenas coisas. Davi contou que o chefe novo o deixava inseguro. Marta contou que sonhara com a casa da infância. Nada grande. Mas, quando se levantaram, ela percebeu que o dia tinha começado de outro jeito: leve, acompanhada.", "Na segunda, foi Davi quem pôs as xícaras na mesa. Na terça, os dois. No fim do mês, o guardanapo virou um papelzinho preso na geladeira: \"10 minutos nossos\"."]},
+      {"heading": "Só um lugar no começo do dia", "paragraphs": ["Marta e Davi não mudaram de vida. Só reservaram dez minutos da manhã. Entenderam que o carinho do dia a dia não pede grandes planos, apenas um lugar no começo do dia onde os dois estejam por inteiro.", "Agora o café esfria porque eles estão conversando demais, e esse, garantem, é o melhor motivo para um café esfriar."], "paragraphLink": {"before": "Se quiser começar também, veja ", "linkText": "25 pequenos gestos de amor que cabem num dia comum", "href": "/blog/pequenos-gestos-de-amor", "after": "."}},
+    ],
+  },
 ];
 
 export function getPost(slug: string) {
