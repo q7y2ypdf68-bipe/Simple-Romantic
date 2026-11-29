@@ -1,0 +1,50 @@
+[
+ {"id":"guia-02-12","foto":"social/banco-imagens/2026-11/101_papeizinhos_cozinha.jpg","pos":"50% 0%","kicker":"Guia grátis · PDF","titulo":"<b>30</b> encontros que <em>cabem no bolso</em>",
+  "slides":[
+   {"k":"Exemplo 1","t":"Cozinhem um <em>prato novo</em>","s":"Escolham uma receita que nenhum dos dois conhece e dividam as tarefas."},
+   {"k":"Exemplo 2","t":"Olhem o céu com um <em>mapa de estrelas</em>","s":"Um aplicativo gratuito e um cobertor bastam."},
+   {"k":"Exemplo 3","t":"Passeiem numa <em>loja diferente</em>","s":"Sem pressão de comprar. É só olhar e comentar o que cada um escolheria."}],
+  "cta":{"k":"Para guardar","t":"Escolham uma, <em>não as trinta</em>","s":"Cada ideia vem com lugar, duração, o que levar e um plano B. O PDF é grátis.","botao":"Link na bio"}},
+ {"id":"perguntas-03-12","foto":"social/banco-imagens/2026-11/104_calcadao_beira_mar.jpg","pos":"50% 20%","kicker":"Conversas","titulo":"<b>25</b> perguntas para <em>conversar de verdade</em>","fs":0.092,
+  "slides":[
+   {"k":"Para começar leve","t":"Qual pequeno momento desta semana <em>fez você sorrir?</em>","s":"Uma pergunta simples abre uma conversa que a rotina não deixa acontecer."},
+   {"k":"Para a conexão","t":"Quando você se sente <em>mais amado por mim?</em>","s":"Escutem sem debater. Não é um teste."},
+   {"k":"Para olhar adiante","t":"Como seria o nosso <em>domingo ideal?</em>","s":"E que tal fazer um pedaço dele neste fim de semana?"}],
+  "cta":{"k":"Para salvar","t":"Escolham <em>só algumas</em> por encontro","s":"As 25 perguntas completas estão no artigo.","botao":"Link na bio"}},
+ {"id":"horoscopo-05-12","foto":"social/banco-imagens/2026-11/103_pipoca_sofa.jpg","pos":"50% 0%","kicker":"Horóscopo do casal · só diversão","titulo":"Áries + Libra: <em>opostos que se completam</em>","fs":0.088,
+  "slides":[
+   {"k":"O clima do dia","t":"Impulso e equilíbrio, <em>lado a lado</em>","s":"Um quer decidir já, o outro quer pensar com calma. Hoje, os dois cedem um pouco."},
+   {"k":"A ideia de encontro","t":"Um passeio com <em>dois destinos</em>","lista":["Cada um escolhe um lugar perto de casa.","Vão aos dois, um depois do outro.","No fim, contem o que cada lugar disse sobre o outro."]},
+   {"k":"O gesto do dia","t":"Deixe o outro <em>escolher primeiro</em>","s":"E diga obrigado sem ironia."}],
+  "cta":{"k":"Qual é o seu par?","t":"Escolha os dois signos e <em>teste hoje</em>","s":"É só brincadeira: signo nenhum prevê o futuro de ninguém. A graça é ter um motivo para chegar mais perto.","botao":"Link na bio"}},
+ {"id":"gastando-07-12","foto":"social/banco-imagens/2026-11/105_sorvete_na_praca.jpg","pos":"50% 20%","kicker":"Ideias para casais","titulo":"<b>15</b> encontros <em>gastando pouco</em>","fs":0.098,
+  "slides":[
+   {"k":"De graça","t":"Um banco de praça, <em>celulares guardados</em>","s":"Trinta minutos de conversa, sem pressa e sem tela."},
+   {"k":"Quase de graça","t":"Café na <em>garrafa térmica</em>","s":"Procurem um lugar bonito para tomar juntos."},
+   {"k":"Em casa","t":"Cinema com <em>ingresso escrito à mão</em>","s":"Petiscos simples e um filme que os dois escolheram."}],
+  "cta":{"k":"Para guardar","t":"Escolham <em>uma</em> para esta semana","s":"As 15 ideias completas estão no artigo.","botao":"Link na bio"}},
+ {"id":"agradeca-08-12","foto":"social/banco-imagens/2026-11/106_caneca_de_cafe.jpg","pos":"50% 20%","kicker":"Conselho da semana","titulo":"Agradeça o que <em>já virou rotina</em>","fs":0.098,
+  "slides":[
+   {"k":"Passo 1","t":"Escolha algo que o outro faz <em>todo dia</em>","s":"O café, a roupa dobrada, a conta paga em dia. O que é constante vira invisível."},
+   {"k":"Passo 2","t":"Diga a frase <em>inteira</em>","s":"O que a pessoa fez e o que isso muda no seu dia. Por exemplo: “obrigado pelo café, eu começo o dia mais leve”."},
+   {"k":"Passo 3","t":"Sem <em>“mas”</em> e sem pedir nada","s":"Pare o que estiver fazendo e olhe para a pessoa. O agradecimento vale por si."}],
+  "cta":{"k":"Dois minutos","t":"Quem vai <em>ouvir um obrigado</em> hoje?","s":"O conselho completo está no artigo.","botao":"Link na bio"}},
+ {"id":"surpresas-09-12","foto":"social/banco-imagens/2026-11/107_bilhete_e_flores.jpg","pos":"50% 20%","kicker":"Surpresas simples","titulo":"<b>12</b> surpresas que <em>não custam quase nada</em>","fs":0.09,
+  "slides":[
+   {"k":"Para um dia comum","t":"Um bilhete <em>na bolsa</em>","s":"Esconda perto do livro ou do café. Basta uma frase."},
+   {"k":"Com música","t":"Uma playlist de <em>cinco músicas</em>","s":"E explique por que escolheu cada uma."},
+   {"k":"Para fazer juntos","t":"Um pôr do sol <em>sem revelar o destino</em>","s":"Só diga: “vista algo confortável”."}],
+  "cta":{"k":"Para salvar","t":"Marque quem merece <em>uma destas</em>","s":"As 12 surpresas completas estão no artigo.","botao":"Link na bio"}},
+ {"id":"natal-10-12","foto":"social/fotos-29-11/natal.jpg","pos":"50% 40%","kicker":"Faltam 15 dias para o Natal","titulo":"Natal a dois: <em>pequenos rituais</em> que viram tradição","fs":0.088,
+  "slides":[
+   {"k":"Ritual 1","t":"Uma carta para abrir <em>no Natal do ano que vem</em>","s":"Curta, escrita à mão, guardada num envelope com a data."},
+   {"k":"Ritual 2","t":"Um passeio à noite para ver <em>as luzes</em>","s":"Levem um chá e deixem o celular no bolso."},
+   {"k":"Ritual 3","t":"O mesmo filme, <em>a mesma manta</em>","s":"Todo ano, com o mesmo lanche. É assim que nasce uma tradição."}],
+  "cta":{"k":"Para guardar","t":"Escolham <em>um</em> e comecem esta semana","s":"As 10 ideias completas estão no artigo.","botao":"Link na bio"}},
+ {"id":"horoscopo-12-12","foto":"social/banco-imagens/2026-11/103_pipoca_sofa.jpg","pos":"50% 0%","kicker":"Horóscopo do casal · só diversão","titulo":"Virgem + Capricórnio: <em>terra que constrói</em>","fs":0.086,
+  "slides":[
+   {"k":"O clima do dia","t":"Calma e <em>cuidado</em> com os detalhes","s":"Os dois gostam de organização. Hoje, usem isso a favor do carinho."},
+   {"k":"A ideia de encontro","t":"Um <em>plano pequeno</em>, bem feito","lista":["Escolham um horário e um lugar perto de casa.","Preparem um lanche simples para levar.","Combinem de antemão: sem celular por uma hora."]},
+   {"k":"O gesto do dia","t":"Elogie um <em>esforço</em> que ninguém viu","s":"Algo que o outro fez em silêncio esta semana."}],
+  "cta":{"k":"Qual é o seu par?","t":"Escolha os dois signos e <em>teste hoje</em>","s":"É só brincadeira: signo nenhum prevê o futuro de ninguém. A graça é ter um motivo para chegar mais perto.","botao":"Link na bio"}}
+]
