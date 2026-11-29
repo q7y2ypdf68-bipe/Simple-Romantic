@@ -41,6 +41,11 @@ export const articleTranslations = [
   { pt: "domingo-em-casal-10-planos-simples-para-hoje", es: "domingo-en-pareja-10-planes-sencillos-para-hoy", en: "sunday-for-couples-10-simple-plans-for-today" },
   { pt: "formas-de-celebrar-aniversario-de-namoro-10-ideias-com-carinho", es: "formas-de-celebrar-un-aniversario-en-pareja-10-ideas-con-carino", en: "ways-to-celebrate-an-anniversary-10-heartfelt-ideas" },
   { pt: "pequenos-gestos-de-carinho-em-casal-10-que-levam-5-minutos", es: "pequenos-gestos-de-carino-en-pareja-10-que-llevan-5-minutos", en: "small-acts-of-affection-for-couples-10-that-take-5-minutes" },
+  { pt: "noite-de-natal-em-casal-10-ideias-para-uma-noite-especial", es: "noche-de-navidad-en-pareja-10-ideas-para-una-noche-especial", en: "christmas-night-for-couples-10-ideas-for-a-special-evening" },
+  { pt: "cartas-de-natal-para-o-amor-5-modelos-simples", es: "cartas-de-navidad-para-tu-pareja-5-modelos-sencillos", en: "christmas-letters-for-your-love-5-simple-templates" },
+  { pt: "reveillon-a-dois-em-casa-10-ideias-baratas", es: "nochevieja-en-pareja-en-casa-10-ideas-economicas", en: "new-years-eve-at-home-for-two-10-budget-ideas" },
+  { pt: "promessas-de-ano-novo-para-casais-12-ideias-leves", es: "propositos-de-ano-nuevo-para-parejas-12-ideas-ligeras", en: "new-year-resolutions-for-couples-12-light-ideas" },
+  { pt: "brinde-a-dois-ritual-da-virada-do-ano", es: "brindis-a-dos-ritual-para-recibir-el-ano", en: "toast-for-two-a-new-years-ritual" },
 ] as const;
 
 type Lang = "pt" | "es" | "en";
