@@ -1,1 +1,287 @@
-[{"id":"conto-13-12","foto":"social/fotos-28-11/conto-13-12.jpg","pos":"50% 50%","kicker":"Conto de domingo","titulo":"Dois chás e <em>um envelope</em>","slides":[{"k":"Dois dias","t":"Os dois esperavam o <em>outro pedir desculpas</em>","s":"Uma discussão por causa do pão. Dois dias de boas maneiras dentro de casa."},{"k":"O envelope","t":"Íris deixou <em>duas xícaras</em> e um bilhete","s":"Tomás chegou com outro envelope no bolso, escrito na noite anterior."},{"k":"A regra","t":"Quem escreve primeiro <em>não perde</em>","s":"A casa é quem ganha."}],"cta":{"k":"Conto fictício","t":"Leia <em>completo</em> no site","s":"Cinco minutos de leitura, com final feliz.","botao":"Link na bio"}}]
+[
+ {
+  "id": "conto-13-12",
+  "foto": "social/fotos-28-11/conto-13-12.jpg",
+  "pos": "50% 50%",
+  "kicker": "Conto de domingo",
+  "titulo": "Dois chás e <em>um envelope</em>",
+  "slides": [
+   {
+    "k": "Dois dias",
+    "t": "Os dois esperavam o <em>outro pedir desculpas</em>",
+    "s": "Uma discussão por causa do pão. Dois dias de boas maneiras dentro de casa."
+   },
+   {
+    "k": "O envelope",
+    "t": "Íris deixou <em>duas xícaras</em> e um bilhete",
+    "s": "Tomás chegou com outro envelope no bolso, escrito na noite anterior."
+   },
+   {
+    "k": "A regra",
+    "t": "Quem escreve primeiro <em>não perde</em>",
+    "s": "A casa é quem ganha."
+   }
+  ],
+  "cta": {
+   "k": "Conto fictício",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Cinco minutos de leitura, com final feliz.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "reveillon-16-12",
+  "foto": "social/fotos-dez/50-reveillon-em-casa.jpg",
+  "pos": "60% 40%",
+  "kicker": "Réveillon a dois em casa",
+  "titulo": "Réveillon em casa: <b>10</b> ideias <em>baratas</em>",
+  "fs": 0.088,
+  "slides": [
+   {
+    "k": "Para montar o cenário",
+    "t": "Duas velas, <em>flores simples</em> e uma toalha bonita",
+    "s": "Petiscos em taças pequenas: azeitonas, frutos secos, queijo e uvas."
+   },
+   {
+    "k": "Para passar o tempo",
+    "t": "Revejam as fotos do ano e escolham <em>a favorita de cada mês</em>",
+    "s": "Depois, dancem uma música na sala, mesmo sem saber dançar."
+   },
+   {
+    "k": "Dica de orçamento",
+    "t": "Combinem um <em>valor máximo</em> antes",
+    "s": "Um cuida da mesa, o outro da música. Custa uma fração de um jantar fora."
+   }
+  ],
+  "cta": {
+   "k": "Para guardar",
+   "t": "Escolham <em>duas ou três</em>, não todas",
+   "s": "As 10 ideias completas estão no artigo.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "cartas-17-12",
+  "foto": "social/fotos-dez/49-cartas-natal-velas.jpg",
+  "pos": "55% 40%",
+  "kicker": "Cartas de Natal",
+  "titulo": "Cartas de Natal: <b>5</b> modelos <em>simples</em> para copiar",
+  "fs": 0.088,
+  "slides": [
+   {
+    "k": "Antes de escrever",
+    "t": "Quinze minutos <em>sem celular</em>",
+    "s": "Escolha um papel de que goste e uma caneta que escreva bem."
+   },
+   {
+    "k": "Uma regra de ouro",
+    "t": "Uma coisa <em>verdadeira e específica</em>",
+    "s": "Vale mais do que várias bonitas e vagas. É isso que o outro vai guardar."
+   },
+   {
+    "k": "No fim",
+    "t": "Releia e <em>corte o que soar pronto</em>",
+    "s": "A frase de efeito fica de fora. Fica a que só você escreveria."
+   }
+  ],
+  "cta": {
+   "k": "Para salvar",
+   "t": "Escreva <em>uma</em> até o Natal",
+   "s": "Os 5 modelos completos estão no artigo.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "guia-23-12",
+  "foto": "social/fotos-dez/luzes-natal.jpg",
+  "pos": "50% 40%",
+  "kicker": "Guia grátis · PDF",
+  "titulo": "<b>30</b> encontros que <em>cabem no bolso</em>",
+  "slides": [
+   {
+    "k": "Exemplo 13",
+    "t": "A <em>playlist</em> da nossa história",
+    "s": "Organizem as faixas em ordem cronológica e ouçam juntos."
+   },
+   {
+    "k": "Exemplo 15",
+    "t": "Noite das <em>histórias de infância</em>",
+    "s": "Perguntem: o que a criança daquela época gostaria de ouvir hoje?"
+   },
+   {
+    "k": "Exemplo 16",
+    "t": "<em>Dança</em> na sala",
+    "s": "Uma pessoa escolhe a última música, como surpresa."
+   }
+  ],
+  "cta": {
+   "k": "Para guardar",
+   "t": "Escolham uma, <em>não as trinta</em>",
+   "s": "Cada ideia vem com lugar, duração, o que levar e um plano B. O PDF é grátis.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "natal-24-12",
+  "foto": "social/fotos-dez/48-natal-noite-aconchego.jpg",
+  "pos": "28% 50%",
+  "kicker": "Noite de Natal em casal",
+  "titulo": "Noite de Natal a dois: <b>10</b> ideias <em>simples</em>",
+  "fs": 0.084,
+  "slides": [
+   {
+    "k": "Para criar o clima",
+    "t": "Só as luzes da <em>árvore e das velas</em>",
+    "s": "Desliguem as luzes do teto e preparem duas canecas de chocolate quente."
+   },
+   {
+    "k": "Para fazer juntos",
+    "t": "Embrulhem o presente um do outro, <em>lado a lado</em>",
+    "s": "Sem espiar. E um prato de Natal em versão mínima, só com o que gostam."
+   },
+   {
+    "k": "Para rir",
+    "t": "<em>Meias de lã</em> iguais",
+    "s": "Só para a foto e para o riso."
+   }
+  ],
+  "cta": {
+   "k": "Para guardar",
+   "t": "Escolham <em>duas ou três</em>, não todas",
+   "s": "As 10 ideias completas estão no artigo.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "horoscopo-19-12",
+  "foto": "social/fotos-dez/ceu-estrelado.jpg",
+  "pos": "50% 0%",
+  "kicker": "Horóscopo do casal · só diversão",
+  "titulo": "Leão + Aquário: <em>opostos que se completam</em>",
+  "fs": 0.082,
+  "slides": [
+   {
+    "k": "O clima do dia",
+    "t": "Brilho e <em>liberdade</em>",
+    "s": "Leão quer atenção, Aquário quer espaço. Hoje, um dá o palco e o outro dá a plateia."
+   },
+   {
+    "k": "A ideia de encontro",
+    "t": "Um passeio pelas <em>luzes de Natal</em>",
+    "lista": [
+     "Escolham uma rua com decoração.",
+     "Cada um escolhe uma parada.",
+     "Levem um chá e deixem o celular no bolso."
+    ]
+   },
+   {
+    "k": "O gesto do dia",
+    "t": "Diga o que <em>admira</em> no outro, sem \"mas\"",
+    "s": "Uma frase só, dita olhando nos olhos."
+   }
+  ],
+  "cta": {
+   "k": "Qual é o seu par?",
+   "t": "Escolha os dois signos e <em>teste hoje</em>",
+   "s": "É só brincadeira: signo nenhum prevê o futuro de ninguém. A graça é ter um motivo para chegar mais perto.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "horoscopo-26-12",
+  "foto": "social/fotos-dez/ceu-estrelado.jpg",
+  "pos": "50% 0%",
+  "kicker": "Horóscopo do casal · só diversão",
+  "titulo": "Escorpião + Câncer: <em>água que acolhe</em>",
+  "fs": 0.082,
+  "slides": [
+   {
+    "k": "O clima do dia",
+    "t": "Intimidade e <em>aconchego</em>",
+    "s": "Os dois sentem fundo. Hoje, o melhor programa é ficar pertinho."
+   },
+   {
+    "k": "A ideia de encontro",
+    "t": "Noite de <em>cobertor</em> e história",
+    "lista": [
+     "Escolham um filme ou um livro para dividir.",
+     "Preparem algo quente para beber.",
+     "Combinem de desligar as notificações."
+    ]
+   },
+   {
+    "k": "O gesto do dia",
+    "t": "Conte um <em>medo pequeno</em>",
+    "s": "Algo que você sente e raramente diz. O outro só escuta."
+   }
+  ],
+  "cta": {
+   "k": "Qual é o seu par?",
+   "t": "Escolha os dois signos e <em>teste hoje</em>",
+   "s": "É só brincadeira: signo nenhum prevê o futuro de ninguém. A graça é ter um motivo para chegar mais perto.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "promessas-30-12",
+  "foto": "social/fotos-dez/51-promessas-ano-novo.jpg",
+  "pos": "45% 40%",
+  "kicker": "Ano Novo a dois",
+  "titulo": "Promessas de Ano Novo: <b>12</b> ideias <em>leves</em>",
+  "fs": 0.088,
+  "slides": [
+   {
+    "k": "Para o dia a dia",
+    "t": "Dez minutos de conversa <em>todo dia</em>, antes de dormir",
+    "s": "E um jantar por semana sem celular na mesa."
+   },
+   {
+    "k": "Para fazer juntos",
+    "t": "Um passeio novo <em>por mês</em>",
+    "s": "Perto de casa e quase de graça. E uma receita nova por mês."
+   },
+   {
+    "k": "Como fazer a lista",
+    "t": "Cada um escreve, <em>vocês ficam com três</em>",
+    "s": "As que os dois escolherem, à mão, num caderno só dos dois."
+   }
+  ],
+  "cta": {
+   "k": "Para guardar",
+   "t": "Escolham <em>três</em> e olhem a lista todo dia 1º",
+   "s": "As 12 ideias completas estão no artigo.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "brinde-31-12",
+  "foto": "social/fotos-dez/52-brinde-virada.jpg",
+  "pos": "50% 40%",
+  "kicker": "Réveillon · ritual da virada",
+  "titulo": "Brinde a dois: <em>cinco passos</em> para a virada",
+  "fs": 0.088,
+  "slides": [
+   {
+    "k": "Passo 1",
+    "t": "Escreva o que quer <em>deixar para trás</em>",
+    "s": "Num papel, antes da meia-noite. E, em outro, o que quer viver no ano novo."
+   },
+   {
+    "k": "Passo 3",
+    "t": "Leiam em voz alta o que <em>agradecem no outro</em>",
+    "s": "De taças na mão."
+   },
+   {
+    "k": "Passo 4",
+    "t": "Brindem olhando nos olhos, <em>depois o relógio</em>",
+    "s": "A virada passa a ser de vocês, não do ponteiro."
+   }
+  ],
+  "cta": {
+   "k": "Para guardar",
+   "t": "Cinco passos, <em>cinco minutos</em>",
+   "s": "O ritual completo está no artigo. Guardem os desejos num envelope e abram no próximo Réveillon.",
+   "botao": "Link na bio"
+  }
+ }
+]
