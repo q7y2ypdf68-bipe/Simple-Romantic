@@ -1,0 +1,62 @@
+[
+ {
+  "id": "pin-01-es",
+  "foto": "social/pins-30-12-a-03-01/fotos/pin-01-es.jpg",
+  "pos": "50% 40%",
+  "kicker": "Ideas para parejas",
+  "titulo": "Una palabra para <em>el año nuevo</em>, en pareja",
+  "tipos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-02-en",
+  "foto": "social/pins-30-12-a-03-01/fotos/pin-02-en.jpg",
+  "pos": "50% 40%",
+  "kicker": "Ideas for couples",
+  "titulo": "Year-end review: <em>3 good things</em> for couples",
+  "tipos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-03-pt",
+  "foto": "social/pins-30-12-a-03-01/fotos/pin-03-pt.jpg",
+  "pos": "50% 40%",
+  "kicker": "Ideias para casais",
+  "titulo": "Brinde a dois: <em>ritual da virada</em> em 5 passos",
+  "tipos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-04-es",
+  "foto": "social/pins-30-12-a-03-01/fotos/pin-04-es.jpg",
+  "pos": "50% 40%",
+  "kicker": "Ideas para parejas",
+  "titulo": "12 propósitos de Año Nuevo <em>ligeros</em> para parejas",
+  "tipos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-05-en",
+  "foto": "social/pins-30-12-a-03-01/fotos/pin-05-en.jpg",
+  "pos": "50% 40%",
+  "kicker": "Short stories",
+  "titulo": "The Lantern and the Letters: <em>a short love story</em>",
+  "tipos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-06-pt",
+  "foto": "social/pins-30-12-a-03-01/fotos/pin-06-pt.jpg",
+  "pos": "50% 40%",
+  "kicker": "Ideias para casais",
+  "titulo": "Uma palavra para o ano: <em>ritual em casal</em>",
+  "tipos": [
+   "pin"
+  ]
+ }
+]
