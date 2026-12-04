@@ -1,0 +1,152 @@
+[
+ {
+  "id": "conselho-15-12",
+  "foto": "social/fotos-dez/conselho-15-12.jpg",
+  "pos": "50% 75%",
+  "kicker": "Conselho da semana",
+  "titulo": "Três coisas boas <em>do ano</em>, escritas a dois",
+  "slides": [
+   {
+    "k": "Passo 1",
+    "t": "Cada um escreve <em>três coisas boas</em> do ano",
+    "s": "Uma viagem, uma conversa, um dia comum que ficou na memória."
+   },
+   {
+    "k": "Passo 2",
+    "t": "Leiam em voz alta, <em>sem comentar</em>",
+    "s": "Um de cada vez. Só agradeçam."
+   },
+   {
+    "k": "Passo 3",
+    "t": "Guardem no caderno e <em>releiam</em> no próximo ano",
+    "s": "Dez minutos bastam."
+   }
+  ],
+  "cta": {
+   "k": "Conselho da semana",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Três minutos de leitura, com exemplos para começar.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "conselho-22-12",
+  "foto": "social/fotos-dez/conselho-22-12.jpg",
+  "pos": "50% 75%",
+  "kicker": "Conselho da semana",
+  "titulo": "Combinem como será <em>o Natal</em>",
+  "slides": [
+   {
+    "k": "Onde e quando",
+    "t": "Combinem <em>horários</em> e quem vai aonde",
+    "s": "Antes da véspera, com o calendário na mão."
+   },
+   {
+    "k": "Presentes",
+    "t": "Decidam <em>quanto gastar</em>",
+    "s": "Assim ninguém se sente em dívida."
+   },
+   {
+    "k": "Só vocês",
+    "t": "Reservem <em>meia hora</em> só para os dois",
+    "s": "Nem que seja com um chá."
+   }
+  ],
+  "cta": {
+   "k": "Conselho da semana",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Dez minutos de conversa evitam a maioria dos atritos.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "conselho-29-12",
+  "foto": "social/fotos-dez/conselho-29-12.jpg",
+  "pos": "50% 70%",
+  "kicker": "Conselho da semana",
+  "titulo": "Uma palavra <em>para 2027</em>",
+  "slides": [
+   {
+    "k": "Escolham",
+    "t": "Cada um escolhe <em>uma palavra</em> para o ano",
+    "s": "Calma, coragem, leveza, presença, viagem."
+   },
+   {
+    "k": "Contem",
+    "t": "Leiam um para o outro e <em>expliquem por quê</em>",
+    "s": "Sem criticar a escolha de ninguém."
+   },
+   {
+    "k": "Colem",
+    "t": "Deixem as palavras <em>à vista</em>",
+    "s": "Na geladeira ou no espelho, todo dia."
+   }
+  ],
+  "cta": {
+   "k": "Conselho da semana",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Um ritual de dez minutos para a virada.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "conto-20-12",
+  "foto": "social/fotos-dez/conto-20-12.jpg",
+  "pos": "50% 55%",
+  "kicker": "Conto de domingo",
+  "titulo": "A árvore que <em>ficou para o fim</em>",
+  "slides": [
+   {
+    "k": "Sem árvore",
+    "t": "Chegaram ao dia 19 <em>sem enfeitar nada</em>",
+    "s": "Um ano de mudanças e cansaço."
+   },
+   {
+    "k": "A caixa",
+    "t": "Cada enfeite trazia <em>uma lembrança</em>",
+    "s": "Até a bolinha rachada, a primeira que compraram juntos."
+   },
+   {
+    "k": "Ficou nossa",
+    "t": "A sala mudou de cor <em>com as luzinhas</em>",
+    "s": "O Natal não pede pressa nem perfeição."
+   }
+  ],
+  "cta": {
+   "k": "Conto fictício",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Cinco minutos de leitura, com final feliz.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "conto-27-12",
+  "foto": "social/fotos-dez/conto-27-12.jpg",
+  "pos": "50% 55%",
+  "kicker": "Conto de domingo",
+  "titulo": "A lanterna <em>e as cartas</em>",
+  "slides": [
+   {
+    "k": "A gaveta",
+    "t": "Uma tarde de chuva e <em>um maço de cartas</em>",
+    "s": "Amarrado com fita vermelha, na casa da avó."
+   },
+   {
+    "k": "Leitura",
+    "t": "Leram até escurecer, <em>à luz da lanterna</em>",
+    "s": "Frases simples que davam um nó na garganta."
+   },
+   {
+    "k": "A ideia",
+    "t": "Uma carta por mês, <em>uma para o outro</em>",
+    "s": "Hoje têm a sua própria gaveta."
+   }
+  ],
+  "cta": {
+   "k": "Conto fictício",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Cinco minutos de leitura, com final feliz.",
+   "botao": "Link na bio"
+  }
+ }
+]
