@@ -1,0 +1,32 @@
+[
+ {
+  "id": "pin-01-es-casal",
+  "foto": "social/fotos-dez/casal-conselho-29-12.jpg",
+  "pos": "50% 12%",
+  "kicker": "Ideas para parejas",
+  "titulo": "Una palabra para <em>el año nuevo</em>, en pareja",
+  "tipos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-02-en-casal",
+  "foto": "social/fotos-dez/casal-conselho-15-12.jpg",
+  "pos": "50% 10%",
+  "kicker": "Ideas for couples",
+  "titulo": "Year-end review: <em>3 good things</em> for couples",
+  "tipos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-03-pt-casal",
+  "foto": "social/fotos-dez/casal-brinde-31-12.jpg",
+  "pos": "50% 12%",
+  "kicker": "Ideias para casais",
+  "titulo": "Brinde a dois: <em>ritual da virada</em> em 5 passos",
+  "tipos": [
+   "pin"
+  ]
+ }
+]
