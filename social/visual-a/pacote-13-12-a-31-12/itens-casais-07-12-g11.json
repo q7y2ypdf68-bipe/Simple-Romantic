@@ -1,0 +1,27 @@
+[
+ {
+  "id": "gerador-11-12",
+  "foto": "social/fotos-dez/reuso-106-caneca.jpg",
+  "pos": "50% 12%",
+  "kicker": "Gerador de ideias · sexta",
+  "titulo": "Sem ideias para <em>hoje?</em> 3 ideias de graça",
+  "fs": 0.09,
+  "slides": [
+   {
+    "k": "Em casa · Baixo custo · Uma hora",
+    "t": "3 ideias para o <em>fim de semana</em>",
+    "lista": [
+     "Relembrar memórias juntos",
+     "Noite de jogos com prêmio",
+     "Aula improvisada em casa"
+    ]
+   }
+  ],
+  "cta": {
+   "k": "Gerador do site",
+   "t": "Gere as <em>suas</em> 3 ideias",
+   "s": "Escolha lugar, orçamento, tempo e clima. É grátis.",
+   "botao": "Link na bio"
+  }
+ }
+]

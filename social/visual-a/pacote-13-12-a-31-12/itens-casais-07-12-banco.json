@@ -1,0 +1,152 @@
+[
+ {
+  "id": "horoscopo-19-12",
+  "foto": "social/fotos-dez/reuso-103-pipoca.jpg",
+  "pos": "50% 18%",
+  "kicker": "Horóscopo do casal · só diversão",
+  "titulo": "Leão + Aquário: <em>opostos que se completam</em>",
+  "fs": 0.082,
+  "slides": [
+   {
+    "k": "O clima do dia",
+    "t": "Brilho e <em>liberdade</em>",
+    "s": "Leão quer atenção, Aquário quer espaço. Hoje, um dá o palco e o outro dá a plateia."
+   },
+   {
+    "k": "A ideia de encontro",
+    "t": "Um passeio pelas <em>luzes de Natal</em>",
+    "lista": [
+     "Escolham uma rua com decoração.",
+     "Cada um escolhe uma parada.",
+     "Levem um chá e deixem o celular no bolso."
+    ]
+   },
+   {
+    "k": "O gesto do dia",
+    "t": "Diga o que <em>admira</em> no outro, sem \"mas\"",
+    "s": "Uma frase só, dita olhando nos olhos."
+   }
+  ],
+  "cta": {
+   "k": "Qual é o seu par?",
+   "t": "Escolha os dois signos e <em>teste hoje</em>",
+   "s": "É só brincadeira: signo nenhum prevê o futuro de ninguém. A graça é ter um motivo para chegar mais perto.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "horoscopo-26-12",
+  "foto": "social/fotos-dez/reuso-107-bilhete.jpg",
+  "pos": "50% 12%",
+  "kicker": "Horóscopo do casal · só diversão",
+  "titulo": "Escorpião + Câncer: <em>água que acolhe</em>",
+  "fs": 0.082,
+  "slides": [
+   {
+    "k": "O clima do dia",
+    "t": "Intimidade e <em>aconchego</em>",
+    "s": "Os dois sentem fundo. Hoje, o melhor programa é ficar pertinho."
+   },
+   {
+    "k": "A ideia de encontro",
+    "t": "Noite de <em>cobertor</em> e história",
+    "lista": [
+     "Escolham um filme ou um livro para dividir.",
+     "Preparem algo quente para beber.",
+     "Combinem de desligar as notificações."
+    ]
+   },
+   {
+    "k": "O gesto do dia",
+    "t": "Conte um <em>medo pequeno</em>",
+    "s": "Algo que você sente e raramente diz. O outro só escuta."
+   }
+  ],
+  "cta": {
+   "k": "Qual é o seu par?",
+   "t": "Escolha os dois signos e <em>teste hoje</em>",
+   "s": "É só brincadeira: signo nenhum prevê o futuro de ninguém. A graça é ter um motivo para chegar mais perto.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "guia-23-12",
+  "foto": "social/fotos-dez/reuso-parque.jpg",
+  "pos": "50% 18%",
+  "kicker": "Guia grátis · PDF",
+  "titulo": "<b>30</b> encontros que <em>cabem no bolso</em>",
+  "slides": [
+   {
+    "k": "Exemplo 13",
+    "t": "A <em>playlist</em> da nossa história",
+    "s": "Organizem as faixas em ordem cronológica e ouçam juntos."
+   },
+   {
+    "k": "Exemplo 15",
+    "t": "Noite das <em>histórias de infância</em>",
+    "s": "Perguntem: o que a criança daquela época gostaria de ouvir hoje?"
+   },
+   {
+    "k": "Exemplo 16",
+    "t": "<em>Dança</em> na sala",
+    "s": "Uma pessoa escolhe a última música, como surpresa."
+   }
+  ],
+  "cta": {
+   "k": "Para guardar",
+   "t": "Escolham uma, <em>não as trinta</em>",
+   "s": "Cada ideia vem com lugar, duração, o que levar e um plano B. O PDF é grátis.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "gerador-18-12",
+  "foto": "social/fotos-dez/reuso-105-sorvete.jpg",
+  "pos": "50% 20%",
+  "kicker": "Gerador de ideias · sexta",
+  "titulo": "Sem ideias para <em>hoje?</em> 3 ideias de graça",
+  "fs": 0.09,
+  "slides": [
+   {
+    "k": "Em casa · Grátis · Uma tarde",
+    "t": "3 ideias para o <em>fim de semana</em>",
+    "lista": [
+     "Dia de cozinha a dois",
+     "Reorganizando juntos",
+     "Karaokê surpresa em casa"
+    ]
+   }
+  ],
+  "cta": {
+   "k": "Gerador do site",
+   "t": "Gere as <em>suas</em> 3 ideias",
+   "s": "Escolha lugar, orçamento, tempo e clima. É grátis.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "gerador-25-12",
+  "foto": "social/fotos-dez/reuso-aniversario.jpg",
+  "pos": "50% 20%",
+  "kicker": "Gerador de Natal · sexta",
+  "titulo": "Dia de Natal sem plano? <em>3 ideias</em>",
+  "fs": 0.09,
+  "slides": [
+   {
+    "k": "Em casa · Baixo custo · Um dia",
+    "t": "3 ideias para o <em>Dia de Natal</em>",
+    "lista": [
+     "Cartas para o futuro",
+     "Arte em casa",
+     "Cápsula do tempo em casa"
+    ]
+   }
+  ],
+  "cta": {
+   "k": "Gerador do site",
+   "t": "Gere as <em>suas</em> 3 ideias",
+   "s": "Escolha lugar, orçamento, tempo e clima. É grátis.",
+   "botao": "Link na bio"
+  }
+ }
+]
