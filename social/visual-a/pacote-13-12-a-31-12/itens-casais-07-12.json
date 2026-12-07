@@ -1,0 +1,94 @@
+[
+ {
+  "id": "conto-27-12",
+  "foto": "social/fotos-dez/casal-conto-27-12.jpg",
+  "pos": "50% 22%",
+  "kicker": "Conto de domingo",
+  "titulo": "A lanterna <em>e as cartas</em>",
+  "slides": [
+   {
+    "k": "A gaveta",
+    "t": "Uma tarde de chuva e <em>um maço de cartas</em>",
+    "s": "Amarrado com fita vermelha, na casa da avó."
+   },
+   {
+    "k": "Leitura",
+    "t": "Leram até escurecer, <em>à luz da lanterna</em>",
+    "s": "Frases simples que davam um nó na garganta."
+   },
+   {
+    "k": "A ideia",
+    "t": "Uma carta por mês, <em>uma para o outro</em>",
+    "s": "Hoje têm a sua própria gaveta."
+   }
+  ],
+  "cta": {
+   "k": "Conto fictício",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Cinco minutos de leitura, com final feliz.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "promessas-30-12",
+  "foto": "social/fotos-dez/casal-promessas-30-12.jpg",
+  "pos": "50% 22%",
+  "kicker": "Ano Novo a dois",
+  "titulo": "Promessas de Ano Novo: <b>12</b> ideias <em>leves</em>",
+  "fs": 0.088,
+  "slides": [
+   {
+    "k": "Para o dia a dia",
+    "t": "Dez minutos de conversa <em>todo dia</em>, antes de dormir",
+    "s": "E um jantar por semana sem celular na mesa."
+   },
+   {
+    "k": "Para fazer juntos",
+    "t": "Um passeio novo <em>por mês</em>",
+    "s": "Perto de casa e quase de graça. E uma receita nova por mês."
+   },
+   {
+    "k": "Como fazer a lista",
+    "t": "Cada um escreve, <em>vocês ficam com três</em>",
+    "s": "As que os dois escolherem, à mão, num caderno só dos dois."
+   }
+  ],
+  "cta": {
+   "k": "Para guardar",
+   "t": "Escolham <em>três</em> e olhem a lista todo dia 1º",
+   "s": "As 12 ideias completas estão no artigo.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "brinde-31-12",
+  "foto": "social/fotos-dez/casal-brinde-31-12.jpg",
+  "pos": "50% 22%",
+  "kicker": "Réveillon · ritual da virada",
+  "titulo": "Brinde a dois: <em>cinco passos</em> para a virada",
+  "fs": 0.088,
+  "slides": [
+   {
+    "k": "Passo 1",
+    "t": "Escreva o que quer <em>deixar para trás</em>",
+    "s": "Num papel, antes da meia-noite. E, em outro, o que quer viver no ano novo."
+   },
+   {
+    "k": "Passo 3",
+    "t": "Leiam em voz alta o que <em>agradecem no outro</em>",
+    "s": "De taças na mão."
+   },
+   {
+    "k": "Passo 4",
+    "t": "Brindem olhando nos olhos, <em>depois o relógio</em>",
+    "s": "A virada passa a ser de vocês, não do ponteiro."
+   }
+  ],
+  "cta": {
+   "k": "Para guardar",
+   "t": "Cinco passos, <em>cinco minutos</em>",
+   "s": "O ritual completo está no artigo. Guardem os desejos num envelope e abram no próximo Réveillon.",
+   "botao": "Link na bio"
+  }
+ }
+]
