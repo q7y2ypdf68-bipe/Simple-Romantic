@@ -1,0 +1,33 @@
+[
+{"id":"advento-09-12","foto":"social/fotos-dez/reuso-005-danca.jpg","pos":"50% 14%","kicker":"Advento do casal","titulo":"15 mini-ideias para <em>chegar ao Natal</em>","fs":0.082,
+ "slides":[
+  {"k":"Dias 10 a 14","t":"Gestos de <em>1 minuto</em>","lista":["10: mande uma foto de vocês dois.","11: faça o café do outro.","12: escreva um elogio num papelzinho.","13: abrace por 20 segundos.","14: pergunte \"como foi o seu dia?\" e escute."]},
+  {"k":"Dias 15 a 19","t":"Momentos <em>a dois</em>","lista":["15: caminhada de 15 minutos sem celular.","16: escolham uma música da semana.","17: jantar à luz de velas, só com o que tem em casa.","18: contem uma lembrança do primeiro encontro.","19: massagem de 5 minutos nos ombros."]},
+  {"k":"Dias 20 a 24","t":"A <em>reta final</em>","lista":["20: enfeitem juntos um cantinho da casa.","21: cada um escreve três gratidões.","22: assistam a um filme de Natal no sofá.","23: preparem juntos uma receita simples.","24: troquem um bilhete escrito à mão."]}
+ ],
+ "cta":{"k":"Quer mais ideias?","t":"Salve este post e <em>marque quem vai fazer com você</em>","s":"Uma por dia. Nenhuma custa dinheiro.","botao":"Link na bio"}},
+{"id":"presentes-11-12","foto":"social/fotos-dez/reuso-102-banca.jpg","pos":"50% 14%","kicker":"Natal sem gastar muito","titulo":"10 presentes até <em>10 €</em>","fs":0.09,
+ "slides":[
+  {"k":"De 1 a 5","t":"Pequenos, <em>pensados</em>","lista":["Um livro usado com uma dedicatória sua.","Uma planta pequena em vaso reaproveitado.","Chocolate preferido com bilhete dentro.","Um par de meias quentinhas.","Moldura simples com uma foto de vocês."]},
+  {"k":"De 6 a 10","t":"Feitos com <em>carinho</em>","lista":["Frasco com 10 motivos para amar o outro.","Vale-massagem ou vale-jantar feito por você.","Playlist impressa em cartão.","Cesta de café da manhã na cama.","Carta de Natal escrita à mão."]}
+ ],
+ "cta":{"k":"Presente bom","t":"é o que mostra que <em>você prestou atenção</em>","s":"No blog tem mais ideias baratas e românticas.","botao":"Link na bio"}},
+{"id":"presentes-12-12","foto":"social/fotos-dez/reuso-006-passeio-noturno.jpg","pos":"50% 14%","kicker":"Natal sem gastar muito","titulo":"10 presentes até <em>R$&nbsp;100</em>","fs":0.09,
+ "slides":[
+  {"k":"De 1 a 5","t":"Úteis e <em>românticos</em>","lista":["Kit de chá ou café especial e duas canecas.","Caixa de bombons artesanais.","Porta-retrato com foto impressa.","Perfume ou hidratante da marca que ele(a) gosta.","Livro que vocês possam ler juntos."]},
+  {"k":"De 6 a 10","t":"Para viver <em>a dois</em>","lista":["Ingresso de cinema com pipoca.","Jogo de cartas ou tabuleiro para duas pessoas.","Cesta de piquenique simples.","Vale-passeio com data marcada.","Álbum de fotos com legendas suas."]}
+ ],
+ "cta":{"k":"Caber no bolso","t":"não é <em>falta de amor</em>","s":"No blog tem mais ideias para surpreender gastando pouco.","botao":"Link na bio"}},
+{"id":"bilhete-22-12","foto":"social/fotos-dez/reuso-007-conversa.jpg","pos":"50% 12%","kicker":"Bilhete de Natal","titulo":"Um bilhete <em>vale mais</em> que um presente caro","fs":0.082,
+ "slides":[
+  {"k":"Como escrever","t":"Três linhas <em>bastam</em>","lista":["Linha 1: algo que você admira no outro.","Linha 2: um momento do ano que ficou na memória.","Linha 3: um desejo para o próximo ano de vocês."]},
+  {"k":"Onde esconder","t":"Surpreenda em <em>lugares simples</em>","lista":["Dentro do casaco ou da bolsa.","Na caneca do café da manhã.","No espelho do banheiro.","Embaixo do travesseiro.","Na árvore, junto com os enfeites."]}
+ ],
+ "cta":{"k":"Escreva hoje","t":"Quem recebe <em>guarda por anos</em>","s":"Salve este post para escrever o seu na noite de Natal.","botao":"Link na bio"}},
+{"id":"balanco-29-12","foto":"social/fotos-dez/reuso-008-calendario.jpg","pos":"50% 14%","kicker":"Balanço do ano a dois","titulo":"5 perguntas para <em>fechar o ano</em> juntos","fs":0.082,
+ "slides":[
+  {"k":"Perguntas 1 a 3","t":"Olhando <em>para trás</em>","lista":["Qual foi o melhor momento do ano para nós?","O que a gente superou junto?","Pelo que você é grato(a) ao outro?"]},
+  {"k":"Perguntas 4 e 5","t":"Olhando <em>para frente</em>","lista":["O que queremos fazer mais vezes em 2027?","Qual pequeno hábito de casal vamos começar?"]}
+ ],
+ "cta":{"k":"Faça com calma","t":"Uma conversa de <em>20 minutos</em>, sem celular","s":"Cada um responde primeiro por escrito. Depois trocam.","botao":"Link na bio"}}
+]

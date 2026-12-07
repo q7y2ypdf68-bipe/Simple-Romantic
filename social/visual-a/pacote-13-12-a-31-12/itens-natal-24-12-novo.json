@@ -1,0 +1,33 @@
+[
+ {
+  "id": "natal-24-12",
+  "foto": "social/fotos-dez/reuso-004-chuva.jpg",
+  "pos": "50% 30%",
+  "kicker": "Noite de Natal em casal",
+  "titulo": "Noite de Natal a dois: <b>10</b> ideias <em>simples</em>",
+  "fs": 0.084,
+  "slides": [
+   {
+    "k": "Para criar o clima",
+    "t": "Só as luzes da <em>árvore e das velas</em>",
+    "s": "Desliguem as luzes do teto e preparem duas canecas de chocolate quente."
+   },
+   {
+    "k": "Para fazer juntos",
+    "t": "Embrulhem o presente um do outro, <em>lado a lado</em>",
+    "s": "Sem espiar. E um prato de Natal em versão mínima, só com o que gostam."
+   },
+   {
+    "k": "Para rir",
+    "t": "<em>Meias de lã</em> iguais",
+    "s": "Só para a foto e para o riso."
+   }
+  ],
+  "cta": {
+   "k": "Para guardar",
+   "t": "Escolham <em>duas ou três</em>, não todas",
+   "s": "As 10 ideias completas estão no artigo.",
+   "botao": "Link na bio"
+  }
+ }
+]
