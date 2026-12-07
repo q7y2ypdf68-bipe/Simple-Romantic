@@ -1,0 +1,142 @@
+[
+ {
+  "id": "reel-natal-1",
+  "foto": "social/fotos-dez/luzes-natal.jpg",
+  "pos": "50% 40%",
+  "kicker": "Natal a dois",
+  "titulo": "3 presentes <em>sem gastar muito</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "reel-natal-2",
+  "foto": "social/fotos-dez/48-natal-noite-aconchego.jpg",
+  "pos": "50% 40%",
+  "kicker": "Presente 1",
+  "titulo": "Um bilhete escrito <em>à mão</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "reel-natal-3",
+  "foto": "social/fotos-dez/49-cartas-natal-velas.jpg",
+  "pos": "50% 40%",
+  "kicker": "Presente 2",
+  "titulo": "Um frasco com <em>10 motivos</em> para amar",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "reel-natal-4",
+  "foto": "social/fotos-dez/reuso-102-banca.jpg",
+  "pos": "50% 40%",
+  "kicker": "Presente 3",
+  "titulo": "Um livro usado com <em>dedicatória</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "reel-natal-5",
+  "foto": "social/fotos-dez/luzes-natal.jpg",
+  "pos": "50% 40%",
+  "kicker": "Simple & Romantic",
+  "titulo": "Mais ideias no blog · <em>link na bio</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "reel-rev-1",
+  "foto": "social/fotos-dez/ceu-estrelado.jpg",
+  "pos": "50% 40%",
+  "kicker": "Réveillon a dois",
+  "titulo": "Ritual da virada em <em>5 passos</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "reel-rev-2",
+  "foto": "social/fotos-dez/50-reveillon-em-casa.jpg",
+  "pos": "50% 40%",
+  "kicker": "Passo 1",
+  "titulo": "Escrevam o que querem <em>deixar para trás</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "reel-rev-3",
+  "foto": "social/fotos-dez/52-brinde-virada.jpg",
+  "pos": "50% 40%",
+  "kicker": "Passo 2",
+  "titulo": "Uma taça para <em>cada um</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "reel-rev-4",
+  "foto": "social/fotos-dez/casal-brinde-31-12.jpg",
+  "pos": "50% 14%",
+  "kicker": "Passo 3",
+  "titulo": "Brindem <em>olhando nos olhos</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "reel-rev-5",
+  "foto": "social/fotos-dez/ceu-estrelado.jpg",
+  "pos": "50% 40%",
+  "kicker": "Passo 4 e 5",
+  "titulo": "Um desejo para 2027 e <em>um beijo à meia-noite</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "reel-rev-6",
+  "foto": "social/fotos-dez/50-reveillon-em-casa.jpg",
+  "pos": "50% 40%",
+  "kicker": "Simple & Romantic",
+  "titulo": "Ritual completo no blog · <em>link na bio</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "story-enquete",
+  "foto": "social/fotos-dez/reuso-010-estrelas.jpg",
+  "pos": "50% 30%",
+  "kicker": "Enquete",
+  "titulo": "Réveillon em casa <em>ou na rua?</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "story-advento",
+  "foto": "social/fotos-dez/reuso-005-danca.jpg",
+  "pos": "50% 20%",
+  "kicker": "Advento do casal",
+  "titulo": "Hoje: <em>abrace por 20 segundos</em>",
+  "formatos": [
+   "reel"
+  ]
+ },
+ {
+  "id": "story-contagem",
+  "foto": "social/fotos-dez/casal-brinde-31-12.jpg",
+  "pos": "50% 14%",
+  "kicker": "Réveillon",
+  "titulo": "Faltam <em>7 dias</em>. Já pensou no brinde?",
+  "formatos": [
+   "reel"
+  ]
+ }
+]
