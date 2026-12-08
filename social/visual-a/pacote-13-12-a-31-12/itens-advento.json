@@ -1,0 +1,452 @@
+[
+ {
+  "id": "advento-10-12",
+  "foto": "social/fotos-dez/reuso-001-piquenique.jpg",
+  "pos": "50% 20%",
+  "kicker": "Advento do casal · dia 10",
+  "titulo": "Mande uma <em>foto de vocês dois</em>",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Escolha uma foto de vocês no celular.",
+     "Mande sem aviso, só com um coração.",
+     "Espere a resposta e deixe virar conversa."
+    ]
+   },
+   {
+    "k": "Lembrança viva",
+    "t": "Por que <em>funciona</em>",
+    "s": "Uma foto muda o clima do dia em 10 segundos."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 11",
+   "t": "Amanhã: <em>faça o café do outro</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-11-12",
+  "foto": "social/fotos-dez/reuso-106-caneca.jpg",
+  "pos": "50% 12%",
+  "kicker": "Advento do casal · dia 11",
+  "titulo": "Faça <em>o café do outro</em>",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Lembre como o outro toma o café ou o chá.",
+     "Prepare e leve até onde a pessoa estiver.",
+     "Sem pressa: sentem juntos por 5 minutos."
+    ]
+   },
+   {
+    "k": "Atenção que se nota",
+    "t": "Por que <em>funciona</em>",
+    "s": "Lembrar do jeito do outro vale mais que qualquer presente."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 12",
+   "t": "Amanhã: <em>um elogio num papelzinho</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-12-12",
+  "foto": "social/fotos-dez/reuso-003-rua-antiga.jpg",
+  "pos": "50% 20%",
+  "kicker": "Advento do casal · dia 12",
+  "titulo": "Esconda <em>um elogio</em> num papelzinho",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Escreva uma frase sincera em um papel.",
+     "Esconda no casaco, na bolsa ou na caneca.",
+     "Deixe o outro achar sozinho."
+    ]
+   },
+   {
+    "k": "Surpresa barata",
+    "t": "Por que <em>funciona</em>",
+    "s": "Um elogio inesperado dura o dia inteiro."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 13",
+   "t": "Amanhã: <em>um abraço de 20 segundos</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-13-12",
+  "foto": "social/fotos-dez/reuso-011-porsol.jpg",
+  "pos": "50% 12%",
+  "kicker": "Advento do casal · dia 13",
+  "titulo": "Um abraço de <em>20 segundos</em>",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Parem o que estão fazendo.",
+     "Abracem e contem até 20 em silêncio.",
+     "Respirem juntos antes de soltar."
+    ]
+   },
+   {
+    "k": "A ciência diz",
+    "t": "Por que <em>funciona</em>",
+    "s": "Abraços longos ajudam o corpo a relaxar. E a gente sente."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 14",
+   "t": "Amanhã: <em>\"como foi o seu dia?\" de verdade</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-14-12",
+  "foto": "social/fotos-dez/reuso-007-conversa.jpg",
+  "pos": "50% 22%",
+  "kicker": "Advento do casal · dia 14",
+  "titulo": "Pergunte <em>\"como foi o seu dia?\"</em> e escute",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Faça a pergunta olhando nos olhos.",
+     "Escute até o fim, sem dar conselho.",
+     "Pergunte \"e como você se sentiu?\""
+    ]
+   },
+   {
+    "k": "Ser ouvido",
+    "t": "Por que <em>funciona</em>",
+    "s": "Quase todo casal quer mais escuta, não mais conselhos."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 15",
+   "t": "Amanhã: <em>uma caminhada sem celular</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-15-12",
+  "foto": "social/fotos-dez/reuso-006-passeio-noturno.jpg",
+  "pos": "50% 12%",
+  "kicker": "Advento do casal · dia 15",
+  "titulo": "Caminhada de <em>15 minutos</em> sem celular",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Deixe o celular em casa ou no bolso.",
+     "Caminhem sem destino, lado a lado.",
+     "Voltem contando uma coisa boa do dia."
+    ]
+   },
+   {
+    "k": "Conversa leve",
+    "t": "Por que <em>funciona</em>",
+    "s": "Andar lado a lado deixa a conversa mais fácil."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 16",
+   "t": "Amanhã: <em>a música da semana</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-16-12",
+  "foto": "social/fotos-dez/reuso-009-livraria.jpg",
+  "pos": "50% 20%",
+  "kicker": "Advento do casal · dia 16",
+  "titulo": "Escolham <em>a música da semana</em>",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Cada um sugere uma música com significado.",
+     "Votem e escolham a de vocês.",
+     "Ouçam juntos e contem por que gostam dela."
+    ]
+   },
+   {
+    "k": "Trilha do casal",
+    "t": "Por que <em>funciona</em>",
+    "s": "Uma música vira lembrança toda vez que toca."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 17",
+   "t": "Amanhã: <em>jantar à luz de velas</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-17-12",
+  "foto": "social/fotos-dez/reuso-001-piquenique.jpg",
+  "pos": "50% 20%",
+  "kicker": "Advento do casal · dia 17",
+  "titulo": "Jantar <em>à luz de velas</em> com o que tem em casa",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Apague a luz forte e acenda uma vela.",
+     "Arrume a mesa, mesmo com comida simples.",
+     "Celulares longe e conversa leve."
+    ]
+   },
+   {
+    "k": "O clima faz tudo",
+    "t": "Por que <em>funciona</em>",
+    "s": "Uma vela transforma qualquer prato num encontro."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 18",
+   "t": "Amanhã: <em>a lembrança do primeiro encontro</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-18-12",
+  "foto": "social/fotos-dez/reuso-002-cozinhando.jpg",
+  "pos": "50% 15%",
+  "kicker": "Advento do casal · dia 18",
+  "titulo": "Contem <em>o primeiro encontro</em>",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Cada um conta como se lembra daquele dia.",
+     "Comparem: o que ficou diferente?",
+     "Riam das partes que vocês esqueceram."
+    ]
+   },
+   {
+    "k": "Memória a dois",
+    "t": "Por que <em>funciona</em>",
+    "s": "Relembrar o começo lembra por que vocês se escolheram."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 19",
+   "t": "Amanhã: <em>5 minutos de massagem</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-19-12",
+  "foto": "social/fotos-dez/reuso-003-rua-antiga.jpg",
+  "pos": "50% 20%",
+  "kicker": "Advento do casal · dia 19",
+  "titulo": "Massagem de <em>5 minutos</em> nos ombros",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Sentem-se um atrás do outro.",
+     "Cinco minutos de cada vez, sem pressa.",
+     "Perguntem: mais forte ou mais leve?"
+    ]
+   },
+   {
+    "k": "Cuidado em ação",
+    "t": "Por que <em>funciona</em>",
+    "s": "O toque faz o corpo largar o cansaço do ano."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 20",
+   "t": "Amanhã: <em>enfeitar um cantinho</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-20-12",
+  "foto": "social/fotos-dez/reuso-011-porsol.jpg",
+  "pos": "50% 12%",
+  "kicker": "Advento do casal · dia 20",
+  "titulo": "Enfeitem <em>juntos</em> um cantinho da casa",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Escolham um canto: janela, mesa ou estante.",
+     "Usem o que já têm: luzinhas, velas, ramos.",
+     "Tirem uma foto do resultado."
+    ]
+   },
+   {
+    "k": "Feito a quatro mãos",
+    "t": "Por que <em>funciona</em>",
+    "s": "O que se faz junto vira tradição."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 21",
+   "t": "Amanhã: <em>três gratidões</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-21-12",
+  "foto": "social/fotos-dez/reuso-107-bilhete.jpg",
+  "pos": "50% 12%",
+  "kicker": "Advento do casal · dia 21",
+  "titulo": "Cada um escreve <em>três gratidões</em>",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Escreva três coisas pelas quais é grato(a).",
+     "Pelo menos uma deve ser sobre o outro.",
+     "Troquem e leiam em voz alta."
+    ]
+   },
+   {
+    "k": "Gratidão em voz alta",
+    "t": "Por que <em>funciona</em>",
+    "s": "Ouvir o que o outro agradece aquece mais que um presente."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 22",
+   "t": "Amanhã: <em>um filme de Natal no sofá</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-22-12",
+  "foto": "social/fotos-dez/reuso-103-pipoca.jpg",
+  "pos": "50% 12%",
+  "kicker": "Advento do casal · dia 22",
+  "titulo": "Filme de Natal <em>no sofá</em>",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Escolham o filme juntos, sem discutir.",
+     "Manta, luz baixa e celular longe.",
+     "No final, digam a cena preferida."
+    ]
+   },
+   {
+    "k": "Programa simples",
+    "t": "Por que <em>funciona</em>",
+    "s": "Rever um clássico junto vira ritual do casal."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 23",
+   "t": "Amanhã: <em>uma receita simples a dois</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-23-12",
+  "foto": "social/fotos-dez/reuso-009-livraria.jpg",
+  "pos": "50% 20%",
+  "kicker": "Advento do casal · dia 23",
+  "titulo": "Preparem <em>uma receita simples</em> juntos",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Escolham algo fácil: bolo de caneca, massa, biscoitos.",
+     "Dividam as tarefas: um mexe, o outro prova.",
+     "Comam juntos, mesmo que fique torto."
+    ]
+   },
+   {
+    "k": "Cozinhar junto",
+    "t": "Por que <em>funciona</em>",
+    "s": "Rir da bagunça na cozinha vale mais que o resultado."
+   }
+  ],
+  "cta": {
+   "k": "Amanhã, dia 24",
+   "t": "Amanhã: <em>um bilhete escrito à mão</em>",
+   "s": "Salve este post e marque quem faz com você.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "advento-24-12",
+  "foto": "social/fotos-dez/reuso-005-danca.jpg",
+  "pos": "50% 14%",
+  "kicker": "Advento do casal · dia 24",
+  "titulo": "Troquem <em>um bilhete</em> escrito à mão",
+  "fs": 0.078,
+  "slides": [
+   {
+    "k": "Faça assim",
+    "t": "Em <em>3 passos</em>",
+    "lista": [
+     "Escreva três linhas sinceras para o outro.",
+     "Entregue à meia-noite ou na manhã de Natal.",
+     "Leiam sem pressa, um na frente do outro."
+    ]
+   },
+   {
+    "k": "O fim do Advento",
+    "t": "Por que <em>funciona</em>",
+    "s": "Quem recebe um bilhete guarda por anos."
+   }
+  ],
+  "cta": {
+   "k": "Feliz Natal",
+   "t": "Que o Natal de vocês seja <em>simples e cheio de amor</em>",
+   "s": "Obrigado por fazer este Advento com a gente.",
+   "botao": "Link na bio"
+  }
+ }
+]
