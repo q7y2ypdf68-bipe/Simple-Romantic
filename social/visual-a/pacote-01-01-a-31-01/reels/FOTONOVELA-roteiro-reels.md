@@ -1,3 +1,22 @@
+# GUIA DOS CASAIS (regra de ouro: o MESMO casal em todas as cenas do Reel; casal diferente em cada Reel)
+
+Como manter o rosto igual numa ferramenta de imagem por IA:
+1. Gere primeiro a FOLHA DO CASAL (prompt abaixo). Escolha a melhor e use essa imagem como REFERÊNCIA em todas as cenas do mesmo Reel (no ChatGPT/Gemini: anexe a folha e escreva "mantenha exatamente estas duas pessoas, mesmo rosto, cabelo e roupa").
+2. Cole SEMPRE a descrição fixa do casal no começo de cada prompt de cena (roupa igual do começo ao fim, para o Reel parecer um dia só).
+3. Todas as cenas: vertical 9:16, foto realista de celular, luz quente, sem texto/letras/logos, sem mãos deformadas (peça "mãos naturais, cinco dedos").
+4. Se um rosto sair diferente, regere só aquela cena. Não aproveite imagem com rosto trocado.
+
+| Reel | Casal fixo (descrição para colar) | Roupa fixa |
+|---|---|---|
+| 1 Meta | Brasileiros, ELA 34, pele clara, cabelo loiro curto, olhos verdes, sardas. ELE 36, pele morena clara, cabelo preto curto, barba rala, olhos castanhos | Ela camisa verde-musgo; ele suéter cinza |
+| 2 Signo | ELA 29, pele negra, cabelo cacheado volumoso, sorriso largo. ELE 31, pele branca, cabelo castanho, óculos redondos de aro fino | Ela blusa amarela; ele camisa jeans |
+| 3 Distância | ELA 30, pele morena, cabelo castanho ondulado até os ombros. ELE 32, pele clara, barba curta castanha, cabelo curto | Ela suéter vinho; ele camisa azul-marinho (cada um em sua casa) |
+| 4 Surpresas | ELA 38, pele clara, cabelo preto liso na altura do queixo, batom vermelho discreto. ELE 40, pele negra, cabelo curto com fios grisalhos, barba grisalha aparada | Ela casaco vermelho; ele jaqueta marrom |
+| 5 Aniversário | ELA 27, pele oliva, cabelo castanho preso em coque, covinhas. ELE 28, pele branca, cabelo ondulado castanho-claro, sem barba | Ela vestido florido de manga curta; ele camisa branca |
+
+Folha do casal (prompt-modelo; troque pela linha do Reel): "Foto realista vertical 9:16, estilo celular. Retrato de corpo inteiro de um casal lado a lado, sorrindo, luz natural suave, fundo neutro de sala. [DESCRIÇÃO DO CASAL + ROUPA FIXA]. Rostos nítidos e naturais, mãos naturais com cinco dedos, sem texto."
+
+---
 # Reels de janeiro em formato fotonovela (cada frase = uma cena que mostra o que ela diz)
 
 Regra nova (decisão do Bruno em 27/12): neste formato os Reels PODEM ter rosto, sempre o MESMO casal dentro de cada Reel (casais diferentes entre Reels; sem repetir rostos de posts). Marcar "conteúdo gerado por IA" ao postar.
