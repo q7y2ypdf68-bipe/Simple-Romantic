@@ -1,0 +1,32 @@
+[
+ {"id":"reel-01-meta","beats":[
+  {"foto":"social/fotos-29-11/agradeca.jpg","pos":"50% 50%","zoom":1.15,"k":"Janeiro a dois","t":"Esqueça a lista de 20 metas.<br><em>Escolham só uma.</em>","d":3.2},
+  {"foto":"social/banco-imagens/2026-11/106_caneca_de_cafe.jpg","pos":"50% 92%","zoom":1.9,"k":"Meta 1","t":"5 minutos de conversa <em>sem celular</em>","d":2.8},
+  {"foto":"social/banco-imagens/2026-11/101_papeizinhos_cozinha.jpg","pos":"50% 96%","zoom":1.9,"k":"Meta 2","t":"1 elogio <em>por escrito</em> por semana","d":2.8},
+  {"foto":"social/banco-imagens/2026-11/107_bilhete_e_flores.jpg","pos":"50% 96%","zoom":1.7,"k":"Meta 3","t":"1 saída simples <em>por mês</em>","d":2.8},
+  {"foto":"social/fotos-28-11/domingo-parque.jpg","pos":"50% 50%","zoom":1.15,"k":"Escolham uma","t":"Comecem <em>hoje.</em><br>Salve e mande para o seu par.","d":3.2}]},
+ {"id":"reel-02-signo","beats":[
+  {"foto":"social/fotos-dez/casal-conto-03-01.jpg","pos":"50% 50%","zoom":1.1,"k":"Só diversão","t":"Qual encontro combina com o <em>signo de vocês?</em>","d":3.2},
+  {"foto":"social/fotos-dez/ceu-estrelado.jpg","pos":"50% 60%","zoom":1.2,"k":"Passo 1","t":"Escolha <em>os dois signos</em>","d":2.6},
+  {"foto":"social/fotos-dez/casal-promessas-30-12.jpg","pos":"50% 50%","zoom":1.1,"k":"Passo 2","t":"Receba uma <em>ideia de encontro</em> para hoje","d":2.8},
+  {"foto":"social/fotos-29-11/gastando.jpg","pos":"50% 70%","zoom":1.4,"k":"Grátis","t":"Horóscopo do casal no <em>link da bio</em>","d":3.2}]},
+ {"id":"reel-03-distancia","beats":[
+  {"foto":"social/fotos-dez/ceu-estrelado.jpg","pos":"50% 60%","zoom":1.2,"k":"Namoro à distância","t":"Longe no mapa.<br><em>Perto no dia a dia.</em>","d":3.2},
+  {"foto":"social/fotos-dez/casal-conto-03-01.jpg","pos":"50% 50%","zoom":1.1,"k":"Jeito 1","t":"Vejam o mesmo filme <em>ao mesmo tempo</em>","d":2.8},
+  {"foto":"social/fotos-28-11/domingo-parque.jpg","pos":"50% 50%","zoom":1.4,"k":"Jeito 2","t":"Mandem uma carta <em>de verdade</em> pelo correio","d":2.8},
+  {"foto":"social/fotos-29-11/agradeca.jpg","pos":"50% 50%","zoom":1.4,"k":"Jeito 3","t":"Um horário <em>fixo</em> de ligação","d":2.8},
+  {"foto":"social/fotos-dez/casal-promessas-30-12.jpg","pos":"50% 50%","zoom":1.1,"k":"Jeito 4","t":"Jantem juntos <em>por vídeo</em>","d":2.8},
+  {"foto":"social/fotos-dez/ceu-estrelado.jpg","pos":"50% 40%","zoom":1.3,"k":"Artigo completo","t":"20 formas de continuar presente. <em>Link na bio.</em>","d":3.0}]},
+ {"id":"reel-04-surpresas","beats":[
+  {"foto":"social/banco-imagens/2026-11/107_bilhete_e_flores.jpg","pos":"50% 96%","zoom":1.7,"k":"Surpresas baratas","t":"3 surpresas que <em>quase não custam nada</em>","d":3.2},
+  {"foto":"social/banco-imagens/2026-11/107_bilhete_e_flores.jpg","pos":"50% 98%","zoom":2.2,"k":"Surpresa 1","t":"Um bilhete <em>no bolso do casaco</em>","d":2.8},
+  {"foto":"social/banco-imagens/2026-11/106_caneca_de_cafe.jpg","pos":"50% 92%","zoom":1.9,"k":"Surpresa 2","t":"O café da manhã que <em>ele(a) nunca pede</em>","d":2.8},
+  {"foto":"social/fotos-29-11/gastando.jpg","pos":"50% 70%","zoom":1.4,"k":"Surpresa 3 · leva 2 minutos","t":"A música do <em>primeiro encontro</em>","d":2.8},
+  {"foto":"social/fotos-28-11/domingo-parque.jpg","pos":"50% 50%","zoom":1.15,"k":"Esta semana","t":"Salve e <em>surpreenda</em> quem você ama","d":3.0}]},
+ {"id":"reel-05-aniversario","beats":[
+  {"foto":"social/fotos-29-11/gastando.jpg","pos":"50% 70%","zoom":1.4,"k":"Aniversário de namoro","t":"Comemorar sem gastar muito? <em>Dá, sim.</em>","d":3.2},
+  {"foto":"social/banco-imagens/2026-11/101_papeizinhos_cozinha.jpg","pos":"50% 96%","zoom":1.9,"k":"Ideia 1","t":"Refaçam o <em>primeiro encontro</em> (lugar e prato)","d":2.8},
+  {"foto":"social/fotos-29-11/agradeca.jpg","pos":"50% 50%","zoom":1.4,"k":"Ideia 2","t":"Escrevam <em>3 lembranças</em> e troquem","d":2.8},
+  {"foto":"social/banco-imagens/2026-11/106_caneca_de_cafe.jpg","pos":"50% 92%","zoom":1.9,"k":"Ideia 3","t":"Uma sobremesa só, <em>para dividir</em>","d":2.8},
+  {"foto":"social/fotos-28-11/domingo-parque.jpg","pos":"50% 50%","zoom":1.15,"k":"Mais ideias","t":"10 formas de celebrar no blog. <em>Link na bio.</em>","d":3.0}]}
+]
