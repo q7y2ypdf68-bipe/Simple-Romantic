@@ -1,0 +1,112 @@
+[
+ {
+  "id": "reel-01-meta-hook",
+  "foto": "social/fotos-dez/51-promessas-ano-novo.jpg",
+  "pos": "50% 40%",
+  "kicker": "Para quem ainda acredita",
+  "titulo": "Dizem que ninguém quer mais amor sério.<br><em>Quem quer, começa assim.</em>",
+  "formatos": [
+   "reel"
+  ],
+  "fs": 0.105
+ },
+ {
+  "id": "reel-01-meta-cta",
+  "foto": "social/fotos-dez/51-promessas-ano-novo.jpg",
+  "pos": "50% 40%",
+  "kicker": "Simple & Romantic",
+  "titulo": "Ainda acredita?<br><em>Mande para quem você escolheu.</em>",
+  "formatos": [
+   "reel"
+  ],
+  "fs": 0.105
+ },
+ {
+  "id": "reel-02-signo-hook",
+  "foto": "social/fotos-dez/ceu-estrelado.jpg",
+  "pos": "50% 40%",
+  "kicker": "Para quem ainda acredita",
+  "titulo": "Os astros não mandam no amor.<br><em>Mas dão uma boa desculpa.</em>",
+  "formatos": [
+   "reel"
+  ],
+  "fs": 0.105
+ },
+ {
+  "id": "reel-02-signo-cta",
+  "foto": "social/fotos-dez/ceu-estrelado.jpg",
+  "pos": "50% 40%",
+  "kicker": "Simple & Romantic",
+  "titulo": "Ainda acredita?<br><em>Marque seu par e descubra.</em>",
+  "formatos": [
+   "reel"
+  ],
+  "fs": 0.105
+ },
+ {
+  "id": "reel-03-distancia-hook",
+  "foto": "social/fotos-dez/ceu-estrelado.jpg",
+  "pos": "50% 40%",
+  "kicker": "Para quem ainda acredita",
+  "titulo": "Amor fiel à distância existe.<br><em>Esse é o segredo.</em>",
+  "formatos": [
+   "reel"
+  ],
+  "fs": 0.105
+ },
+ {
+  "id": "reel-03-distancia-cta",
+  "foto": "social/fotos-dez/ceu-estrelado.jpg",
+  "pos": "50% 40%",
+  "kicker": "Simple & Romantic",
+  "titulo": "Ainda acredita?<br><em>Mande para quem espera por você.</em>",
+  "formatos": [
+   "reel"
+  ],
+  "fs": 0.105
+ },
+ {
+  "id": "reel-04-surpresas-hook",
+  "foto": "social/fotos-dez/conto-27-12.jpg",
+  "pos": "50% 40%",
+  "kicker": "Para quem ainda acredita",
+  "titulo": "Amor de verdade ainda existe.<br><em>E quase não custa nada.</em>",
+  "formatos": [
+   "reel"
+  ],
+  "fs": 0.105
+ },
+ {
+  "id": "reel-04-surpresas-cta",
+  "foto": "social/fotos-dez/conto-27-12.jpg",
+  "pos": "50% 40%",
+  "kicker": "Simple & Romantic",
+  "titulo": "Ainda acredita?<br><em>Salve e surpreenda esta semana.</em>",
+  "formatos": [
+   "reel"
+  ],
+  "fs": 0.105
+ },
+ {
+  "id": "reel-05-aniversario-hook",
+  "foto": "social/fotos-dez/52-brinde-virada.jpg",
+  "pos": "50% 40%",
+  "kicker": "Para quem ainda acredita",
+  "titulo": "Anos juntos não é sorte.<br><em>É escolha, todo dia.</em>",
+  "formatos": [
+   "reel"
+  ],
+  "fs": 0.105
+ },
+ {
+  "id": "reel-05-aniversario-cta",
+  "foto": "social/fotos-dez/52-brinde-virada.jpg",
+  "pos": "50% 40%",
+  "kicker": "Simple & Romantic",
+  "titulo": "Ainda acredita?<br><em>Mande para quem escolheu você.</em>",
+  "formatos": [
+   "reel"
+  ],
+  "fs": 0.105
+ }
+]
