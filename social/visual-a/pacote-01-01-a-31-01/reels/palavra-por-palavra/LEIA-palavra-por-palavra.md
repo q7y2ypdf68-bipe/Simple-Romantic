@@ -1,3 +1,5 @@
+> ⚠️ PROVISÓRIO: estes 4 vídeos usam fotos de ambiente repetidas. NÃO POSTAR assim. Serão refeitos em fotonovela (ver FOTONOVELA-ppp-roteiro.md).
+
 # Série "Palavra por palavra" (4 Reels, ~19 s, sem som, sem rosto, sem imagem nova)
 Formato herói do S&R: a frase exata para um momento difícil, feita para mandar no Direct. Postar depois das 16h (Lisboa), música escolhida no app (suave), marcar "conteúdo gerado por IA" não é necessário (sem pessoas), mas as imagens são geradas por IA: marcar por segurança.
 
