@@ -1,8 +1,8 @@
 [
  {
   "id": "guia-06-01",
-  "foto": "social/fotos-dez/conselho-22-12.jpg",
-  "pos": "50% 55%",
+  "foto": "social/fotos-janeiro/capa-guia-06.jpg",
+  "pos": "50% 45%",
   "kicker": "Guia grátis · PDF",
   "titulo": "<b>30</b> encontros que <em>cabem no bolso</em>",
   "slides": [
@@ -121,10 +121,10 @@
  },
  {
   "id": "chuva-07-01",
-  "foto": "social/fotos-dez/conto-27-12.jpg",
-  "pos": "50% 60%",
+  "foto": "social/fotos-janeiro/capa-chuva-07.jpg",
+  "pos": "50% 40%",
   "kicker": "Dia de chuva a dois",
-  "titulo": "Chuva lá fora, <em>plano dentro</em> de casa",
+  "titulo": "Chuva lá fora, <em>plano a dois</em>",
   "slides": [
    {
     "k": "Em casa",
