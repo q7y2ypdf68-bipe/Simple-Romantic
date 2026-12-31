@@ -1,5 +1,6 @@
 import { AdultGate } from "../../components/AdultGate";
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -88,7 +89,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <ShareButtons title={post.title} path={`/blog/${post.slug}`} />
         {post.contentNotice && <aside className="article-content-notice" aria-label="Identificação do conteúdo"><strong>{post.contentNotice.label}</strong><p>{post.contentNotice.text}</p></aside>}
         {post.intro.map((paragraph) => <p className="article-intro" key={paragraph}>{paragraph}</p>)}
-        {post.sections.map((section) => <section key={section.heading}><h2>{section.heading}</h2>{section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}{section.paragraphLink && <p>{section.paragraphLink.before}<Link href={section.paragraphLink.href}>{section.paragraphLink.linkText}</Link>{section.paragraphLink.after}</p>}{section.afterParagraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}{section.items && <ul>{section.items.map((item) => <li key={item}>{item}</li>)}</ul>}</section>)}
+        {post.sections.map((section, i) => <Fragment key={section.heading}><section><h2>{section.heading}</h2>{section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}{section.paragraphLink && <p>{section.paragraphLink.before}<Link href={section.paragraphLink.href}>{section.paragraphLink.linkText}</Link>{section.paragraphLink.after}</p>}{section.afterParagraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}{section.items && <ul>{section.items.map((item) => <li key={item}>{item}</li>)}</ul>}</section>{i === 1 && !post.contentNotice && post.sections.length > 2 && <aside className="article-cta article-cta-mid" aria-label="Guia grátis em PDF"><p className="eyebrow">GUIA GRÁTIS EM PDF</p><p className="article-cta-mid-title">30 encontros que cabem no bolso</p><Link className="button primary" href="/#guias">Quero receber o guia <span>→</span></Link></aside>}</Fragment>)}
         <aside className="article-cta article-cta-guide" aria-label="Guia gratuito">
           <p className="eyebrow">GUIA GRATUITO</p>
           <h2>30 encontros simples para gastar pouco</h2>

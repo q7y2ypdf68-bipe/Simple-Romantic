@@ -593,9 +593,9 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "regalo-de-navidad-barato-para-pareja-12-ideas",
-    title: "Regalo de Navidad barato para pareja: 12 ideas que parecen pensadas",
-    seoTitle: "Regalo de Navidad barato para pareja: 12 ideas creativas",
-    excerpt: "Doce ideas de regalos navideños baratos y llenos de significado: hechos a mano, en forma de experiencia o con la huella de los dos.",
+    title: "Regalos baratos para pareja: 12 ideas que parecen pensadas",
+    seoTitle: "Regalos baratos para pareja: 12 ideas originales (Reyes, San Valentín y más)",
+    excerpt: "Doce regalos baratos para pareja, hechos a mano, en forma de experiencia o con la huella de los dos. Valen para Reyes, San Valentín, un aniversario o cualquier día.",
     category: "IDEAS PARA PAREJAS",
     series: "IDEIAS E GUIAS",
     image: "/images/blog/39-presente-natal-barato.webp",
@@ -604,7 +604,7 @@ export const posts: BlogPost[] = [
     publishedIso: "2026-11-19",
     readTime: "5 min de lectura",
     translationOf: "presente-de-natal-barato-para-casal-12-ideias",
-    intro: ["Un buen regalo de Navidad no tiene por qué ser caro. Suele ser el que demuestra que alguien se fijó en quién eres.","Estas doce ideas caben en presupuestos pequeños y valen más por el cuidado que por el precio."],
+    intro: ["Un buen regalo no tiene por qué ser caro. Suele ser el que demuestra que alguien se fijó en quién eres.","Estas doce ideas caben en presupuestos pequeños y sirven para Reyes, San Valentín (14 de febrero), un aniversario o un día cualquiera: valen más por el cuidado que por el precio."],
     sections: [
       {"heading":"Hechos a mano","items":["Un libro de recuerdos: fotos impresas y una frase corta debajo de cada una.","Un bote con 52 notas, una por cada semana del año, con pequeñas ideas de cita.","Una tarjeta con una carta escrita a mano sobre lo que más te gustó del año.","Una lista de canciones con la banda sonora de vuestra historia, con una portada hecha por ti."]},
       {"heading":"En forma de experiencia","items":["Un vale por una cena casera: un plato que le encanta, hecho por ti, con fecha marcada.","Un paseo sorpresa, con hora y lugar escritos en un sobre para abrir ese día.","Un vale por un masaje o por una tarde sin tareas, con todo resuelto por ti.","Una noche de películas elegidas a mano, con merienda y manta."]},

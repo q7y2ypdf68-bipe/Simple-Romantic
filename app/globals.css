@@ -252,6 +252,8 @@ footer>small,footer>div{font-size:14px;line-height:1.5}
 .article-cta{margin-top:85px;padding:50px;border-radius:28px;background:linear-gradient(135deg,#fff4da,#ffe6ef);text-align:left}
 .article-cta-guide{margin-top:60px}
 .article-cta-guide + .article-cta{margin-top:28px}
+.article-cta-mid{margin:36px 0;padding:22px 24px;text-align:center}
+.article-cta-mid .article-cta-mid-title{font-family:var(--font-display,inherit);font-size:1.35rem;line-height:1.25;margin:6px 0 14px}
 .article-cta .eyebrow{font-size:12px}
 .article-cta h2{font-size:38px}
 .article-cta-actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:22px}
