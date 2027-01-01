@@ -54,6 +54,7 @@ export const articleTranslations = [
   { pt: "brinde-a-dois-ritual-da-virada-do-ano", es: "brindis-a-dos-ritual-para-recibir-el-ano", en: "toast-for-two-a-new-years-ritual" },
   { pt: "conto-o-caderno-de-dezembro", es: "cuento-el-cuaderno-de-diciembre", en: "story-the-december-notebook" },
   { pt: "conto-o-cachecol-vermelho", es: "cuento-la-bufanda-roja", en: "story-the-red-scarf" },
+  { pt: "conselho-da-semana-uma-meta-pequena-para-janeiro", es: "consejo-semanal-una-meta-pequena-para-enero", en: "weekly-tip-one-small-goal-for-january" },
 ] as const;
 
 type Lang = "pt" | "es" | "en";

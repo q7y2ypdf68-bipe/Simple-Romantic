@@ -1728,6 +1728,26 @@ export const blogPosts: BlogPost[] = [
       {"heading": "Dois vermelhos", "paragraphs": ["Voltou já de noite, com o cachecol no pescoço e o nariz gelado. Marta o esperava na janela. \"Eu ia fazer outro\", disse. \"Eu não quero outro\", disse ele. \"Quero esse, com a ponta torta.\"", "No fim de janeiro, Marta começou um segundo, menor, do mesmo vermelho. Hoje, nos dias mais frios, os dois saem de casa juntos, cada um com o seu. Aprenderam que um presente feito à mão vale menos pela perfeição e mais pelas noites que alguém dedicou a ele."], "paragraphLink": {"before": "Para mais gestos simples como este, veja ", "linkText": "Pequenos gestos de carinho em casal: 10 que levam 5 minutos", "href": "/blog/pequenos-gestos-de-carinho-em-casal-10-que-levam-5-minutos", "after": "."}},
     ],
   },
+  {
+    slug: "conselho-da-semana-uma-meta-pequena-para-janeiro",
+    title: "Conselho da semana: escolham uma meta pequena para janeiro",
+    seoTitle: "Meta de casal para janeiro: uma só, pequena e possível",
+    excerpt: "Em vez de uma lista enorme, uma única meta pequena, escolhida a dois, que cabe na rotina de janeiro e dá vontade de repetir.",
+    category: "CONSELHO DA SEMANA",
+    series: "CONSELHO DA SEMANA",
+    image: "/images/blog/61-conselho-meta-janeiro.webp",
+    imageAlt: "Mesa de cozinha pela manhã com duas canecas, um caderno aberto e uma caneta, à luz suave da janela",
+    published: "5 de janeiro de 2027",
+    publishedIso: "2027-01-05",
+    readTime: "3 min de leitura",
+    intro: ["Janeiro chega cheio de listas e, por volta do dia 20, metade delas já foi esquecida. Em casal, o risco é maior: duas listas, duas pressas.", "O conselho desta terça-feira é simples: escolham uma única meta pequena para o mês, combinada entre os dois."],
+    sections: [
+      {"heading": "Como escolher", "items": ["Cada um escreve, sozinho, uma coisa que gostaria de viver mais em janeiro.", "Leiam em voz alta e procurem o ponto em comum, como caminhar mais ou jantar sem celular.", "Escolham só uma e deixem a outra para fevereiro."]},
+      {"heading": "O que faz uma meta ser pequena", "items": ["Cabe em menos de quinze minutos por dia.", "Não custa dinheiro.", "Dá para cumprir num dia ruim, e isso é o que a faz durar."]},
+      {"heading": "Exemplos para começar", "items": ["Uma caminhada de dez minutos depois do jantar.", "Um elogio por dia, dito em voz alta.", "Uma refeição por semana sem televisão."]},
+      {"heading": "O pequeno compromisso da semana", "paragraphs": ["Escolham a meta hoje, escrevam num papel e colem na geladeira. No fim do mês, conversem sobre como foi, sem cobrança."], "paragraphLink": {"before": "Para mais ideias leves para o ano, veja as ", "linkText": "promessas de Ano Novo para casais", "href": "/blog/promessas-de-ano-novo-para-casais-12-ideias-leves", "after": "."}},
+    ],
+  },
 ];
 
 export function getPost(slug: string) {
