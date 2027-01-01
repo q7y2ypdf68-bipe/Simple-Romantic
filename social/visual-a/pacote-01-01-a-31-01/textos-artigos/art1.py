@@ -1,0 +1,44 @@
+# -*- coding: utf-8 -*-
+A = {
+"img": "59-conto-caderno-dezembro", "pt_slug": "conto-o-caderno-de-dezembro",
+"es_slug": "cuento-el-cuaderno-de-diciembre", "en_slug": "story-the-december-notebook",
+"iso": "2027-01-03", "pt_date": "3 de janeiro de 2027", "es_date": "3 de enero de 2027", "en_date": "January 3, 2027",
+"pt": {
+ "title": "O caderno de dezembro",
+ "excerpt": "Um conto sobre um caderno barato, uma linha por noite e o que dois pessoas descobrem ao lê-lo juntas no último dia do ano.",
+ "alt": "Casal sorrindo à mesa da cozinha, ele escrevendo num caderno e ela apoiada na mão, com duas canecas de café",
+ "read": "5 min de leitura",
+ "intro": ["No dia 1º de dezembro, Lívia comprou um caderno de capa mole por dois euros e o deixou aberto em cima da mesa da cozinha, ao lado da cafeteira.", "A regra era simples: cada noite, cada um escrevia uma linha sobre o dia. Só uma. E o outro podia ler, mas só no último dia do ano."],
+ "sections": [
+  {"heading": "A regra das duas linhas", "paragraphs": ["Tomás achou graça. Ele era de números, de planilhas, de respostas curtas. \"Uma linha só?\", perguntou. \"Uma linha só\", disse Lívia. \"Se for grande demais, a gente desiste em uma semana.\"","Na primeira noite, ele escreveu: \"Choveu. Ela chegou molhada e riu de mim por causa do guarda-chuva quebrado.\" Fechou o caderno como quem guarda um segredo pequeno."]},
+  {"heading": "Trinta e uma linhas", "paragraphs": ["Dezembro foi um mês comprido. Houve dia de reunião até tarde, dia de discussão por causa de nada, dia em que os dois só disseram \"boa noite\". Mas toda noite o caderno esperava, e toda noite alguém escrevia.","Algumas linhas eram tortas de cansaço. Outras, de propósito, eram piadas: \"Hoje ele queimou o arroz. Foi heroico.\" E o curioso é que, à medida que escreviam, começaram a prestar atenção ao dia para ter o que contar."]},
+  {"heading": "O último dia do ano", "paragraphs": ["Na manhã de 31, fizeram café e sentaram lado a lado, com o caderno entre as canecas. Lívia abriu na primeira página. Tomás leu em voz alta a linha dela: \"Hoje ele me trouxe o casaco sem eu pedir. Guardei o gesto.\"","Foram lendo um dia de cada vez, rindo, calando, apertando a mão um do outro. Descobriram que o mês mais difícil do ano tinha, em quase todas as páginas, uma pequena ternura que nenhum dos dois teria lembrado sozinho."]},
+  {"heading": "A página em branco", "paragraphs": ["Quando acabaram, sobrou uma página. Tomás pegou a caneta e escreveu, devagar: \"Ano que vem, outro caderno.\" Lívia acrescentou embaixo: \"E mais uma linha por dia.\"","Hoje o caderno de dezembro fica numa prateleira da cozinha, e o de janeiro já está aberto na mesa. Aprenderam que um casal não precisa de grandes registros para guardar a própria história: precisa de uma linha honesta, todas as noites."], "paragraphLink": {"before": "Para começar o ano com mais leveza, veja as ", "linkText": "promessas de Ano Novo para casais: 12 ideias leves", "href": "/blog/promessas-de-ano-novo-para-casais-12-ideias-leves", "after": "."}}
+ ]},
+"es": {
+ "title": "El cuaderno de diciembre",
+ "excerpt": "Un cuento sobre un cuaderno barato, una línea por noche y lo que descubren dos personas al leerlo juntas el último día del año.",
+ "alt": "Pareja sonriendo en la mesa de la cocina, él escribiendo en un cuaderno y ella apoyada en la mano, con dos tazas de café",
+ "read": "5 min de lectura",
+ "notice": ["CUENTO FICTICIO", "Esta historia es una obra de ficción. Los personajes y los hechos han sido creados para esta publicación."],
+ "intro": ["El 1 de diciembre, Lívia compró un cuaderno de tapa blanda por dos euros y lo dejó abierto sobre la mesa de la cocina, junto a la cafetera.", "La regla era sencilla: cada noche, cada uno escribía una línea sobre el día. Solo una. Y el otro podía leerla, pero solo el último día del año."],
+ "sections": [
+  {"heading": "La regla de las dos líneas", "paragraphs": ["A Tomás le hizo gracia. Él era de números, de hojas de cálculo, de respuestas cortas. «¿Una sola línea?», preguntó. «Una sola —dijo Lívia—. Si es demasiado grande, lo dejamos en una semana».","La primera noche escribió: «Llovió. Ella llegó mojada y se rio de mí por el paraguas roto». Cerró el cuaderno como quien guarda un secreto pequeño."]},
+  {"heading": "Treinta y una líneas", "paragraphs": ["Diciembre fue un mes largo. Hubo un día de reunión hasta tarde, un día de discusión por nada, un día en que solo se dijeron «buenas noches». Pero cada noche el cuaderno esperaba, y cada noche alguien escribía.","Algunas líneas salían torcidas de cansancio. Otras, a propósito, eran bromas: «Hoy él quemó el arroz. Fue heroico». Y lo curioso es que, al escribir, empezaron a prestar atención al día para tener algo que contar."]},
+  {"heading": "El último día del año", "paragraphs": ["La mañana del 31 hicieron café y se sentaron lado a lado, con el cuaderno entre las tazas. Lívia lo abrió por la primera página. Tomás leyó en voz alta la línea de ella: «Hoy me ha traído el abrigo sin que se lo pidiera. Guardé el gesto».","Fueron leyendo un día tras otro, riendo, callando, apretándose la mano. Descubrieron que el mes más difícil del año tenía, en casi todas las páginas, una pequeña ternura que ninguno habría recordado solo."]},
+  {"heading": "La página en blanco", "paragraphs": ["Cuando terminaron, sobró una página. Tomás cogió el bolígrafo y escribió, despacio: «El año que viene, otro cuaderno». Lívia añadió debajo: «Y una línea más cada día».","Hoy el cuaderno de diciembre está en un estante de la cocina, y el de enero ya está abierto sobre la mesa. Aprendieron que una pareja no necesita grandes registros para guardar su historia: necesita una línea honesta, todas las noches."], "paragraphLink": {"before": "Para empezar el año con más ligereza, mirad los ", "linkText": "propósitos de Año Nuevo para parejas: 12 ideas ligeras", "href": "/es/blog/propositos-de-ano-nuevo-para-parejas-12-ideas-ligeras", "after": "."}}
+ ]},
+"en": {
+ "title": "The December Notebook",
+ "excerpt": "A story about a cheap notebook, one line a night and what two people discover reading it together on the last day of the year.",
+ "alt": "Couple smiling at the kitchen table, he writing in a notebook and she resting her chin on her hand, with two coffee mugs",
+ "read": "5 min read",
+ "notice": ["FICTIONAL STORY", "This story is a work of fiction. Characters and events were created for this publication."],
+ "intro": ["On December 1st, Lívia bought a soft-cover notebook for two euros and left it open on the kitchen table, next to the coffee maker.", "The rule was simple: each night, each of them wrote one line about the day. Only one. And the other could read it, but only on the last day of the year."],
+ "sections": [
+  {"heading": "The two-line rule", "paragraphs": ["Tomás thought it was funny. He was a numbers person, spreadsheets and short answers. \"Just one line?\" he asked. \"Just one,\" said Lívia. \"If it's too big, we'll quit in a week.\"","The first night he wrote: \"It rained. She came home soaked and laughed at me about the broken umbrella.\" He closed the notebook like someone keeping a small secret."]},
+  {"heading": "Thirty-one lines", "paragraphs": ["December was a long month. There was a day of meetings that ran late, a day of arguing over nothing, a day when all they said was \"good night.\" But every night the notebook waited, and every night someone wrote.","Some lines came out crooked with tiredness. Others were jokes on purpose: \"Today he burned the rice. It was heroic.\" And the odd thing is that, as they wrote, they began to pay attention to the day so they'd have something to tell."]},
+  {"heading": "The last day of the year", "paragraphs": ["On the morning of the 31st they made coffee and sat side by side, the notebook between the mugs. Lívia opened to the first page. Tomás read her line aloud: \"Today he brought me my coat without my asking. I'm keeping that.\"","They read one day at a time, laughing, going quiet, squeezing each other's hand. They found that the hardest month of the year held, on almost every page, a small tenderness neither of them would have remembered alone."]},
+  {"heading": "The blank page", "paragraphs": ["When they finished, one page was left. Tomás picked up the pen and wrote, slowly: \"Next year, another notebook.\" Lívia added underneath: \"And one more line every day.\"","Today the December notebook sits on a kitchen shelf, and the January one is already open on the table. They learned that a couple doesn't need big records to keep their story: they need one honest line, every night."], "paragraphLink": {"before": "To start the year lightly, see our ", "linkText": "New Year's resolutions for couples: 12 light ideas", "href": "/en/blog/new-year-resolutions-for-couples-12-light-ideas", "after": "."}}
+ ]}
+}

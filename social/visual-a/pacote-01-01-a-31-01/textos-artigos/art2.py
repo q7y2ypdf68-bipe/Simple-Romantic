@@ -1,0 +1,44 @@
+# -*- coding: utf-8 -*-
+A = {
+"img": "60-conto-cachecol-vermelho", "pt_slug": "conto-o-cachecol-vermelho",
+"es_slug": "cuento-la-bufanda-roja", "en_slug": "story-the-red-scarf",
+"iso": "2027-01-10", "pt_date": "10 de janeiro de 2027", "es_date": "10 de enero de 2027", "en_date": "January 10, 2027",
+"pt": {
+ "title": "O cachecol vermelho",
+ "excerpt": "Um conto sobre um cachecol feito devagar, uma ponta desigual e o dia em que ele quase se perdeu no ônibus.",
+ "alt": "Mulher sorrindo ajeita o cachecol vermelho no pescoço do companheiro, à porta de casa, num dia frio",
+ "read": "5 min de leitura",
+ "intro": ["Marta começou o cachecol em outubro, nas noites em que Caio chegava tarde e ela ficava com as agulhas e um novelo vermelho no sofá.", "Não era boa tricoteira. Aprendera com vídeos, errava pontos, desmanchava fileiras inteiras. Mas o vermelho era o da cor que Caio sempre elogiava nas vitrines."],
+ "sections": [
+  {"heading": "Uma fileira por noite", "paragraphs": ["Ela escondia o trabalho numa cesta atrás da porta do quarto. Caio fingia não ver. Às vezes notava o cheiro de lã no ar, ouvia o barulho das agulhas, e voltava para a sala de pontas de pé.","Em meados de dezembro, a peça estava pronta. Tinha uma ponta mais larga que a outra e uma franja meio torta. Marta quase a desfez de vergonha, mas era tarde: já estava embrulhada."]},
+  {"heading": "Na porta de casa", "paragraphs": ["Entregou na manhã de um dia gelado, na porta de casa, com o casaco dele ainda aberto. Caio desembrulhou devagar, sem dizer nada. Enrolou o cachecol duas vezes e ficou parado olhando para ela.","\"Está torto\", confessou Marta, rindo. \"Está perfeito\", respondeu ele. E a ajudou a ajeitar a lã no próprio pescoço, como se fosse ela quem precisasse de cuidado."]},
+  {"heading": "O dia em que sumiu", "paragraphs": ["Uma semana depois, Caio voltou do trabalho sem o cachecol. Tinha esquecido no ônibus. Ficou mudo na porta, com cara de quem perdeu um pedaço do dia. Marta disse que não tinha problema, que fazia outro. Mas ele já estava pegando o casaco de novo.","Passou duas horas de ponto em ponto da linha, perguntando a motoristas, olhando em bancos. Achou no terminal, dobrado com cuidado por uma funcionária que tinha reparado na franja torta."]},
+  {"heading": "Dois vermelhos", "paragraphs": ["Voltou já de noite, com o cachecol no pescoço e o nariz gelado. Marta o esperava na janela. \"Eu ia fazer outro\", disse. \"Eu não quero outro\", disse ele. \"Quero esse, com a ponta torta.\"","No fim de janeiro, Marta começou um segundo, menor, do mesmo vermelho. Hoje, nos dias mais frios, os dois saem de casa juntos, cada um com o seu. Aprenderam que um presente feito à mão vale menos pela perfeição e mais pelas noites que alguém dedicou a ele."], "paragraphLink": {"before": "Para mais gestos simples como este, veja ", "linkText": "Pequenos gestos de carinho em casal: 10 que levam 5 minutos", "href": "/blog/pequenos-gestos-de-carinho-em-casal-10-que-levam-5-minutos", "after": "."}}
+ ]},
+"es": {
+ "title": "La bufanda roja",
+ "excerpt": "Un cuento sobre una bufanda hecha despacio, un extremo desigual y el día en que casi se pierde en el autobús.",
+ "alt": "Mujer sonriente ajusta la bufanda roja en el cuello de su pareja, en la puerta de casa, en un día frío",
+ "read": "5 min de lectura",
+ "notice": ["CUENTO FICTICIO", "Esta historia es una obra de ficción. Los personajes y los hechos han sido creados para esta publicación."],
+ "intro": ["Marta empezó la bufanda en octubre, en las noches en que Caio llegaba tarde y ella se quedaba en el sofá con las agujas y un ovillo rojo.", "No era buena tejedora. Había aprendido con vídeos, se equivocaba de puntos, deshacía filas enteras. Pero el rojo era el color que Caio siempre elogiaba en los escaparates."],
+ "sections": [
+  {"heading": "Una fila por noche", "paragraphs": ["Escondía el trabajo en una cesta detrás de la puerta del dormitorio. Caio fingía no verlo. A veces notaba el olor a lana en el aire, oía el ruido de las agujas y volvía al salón de puntillas.","A mediados de diciembre, la pieza estaba lista. Tenía un extremo más ancho que el otro y un flequillo algo torcido. Marta casi la deshizo de vergüenza, pero ya era tarde: estaba envuelta."]},
+  {"heading": "En la puerta de casa", "paragraphs": ["Se la entregó una mañana helada, en la puerta de casa, con el abrigo de él aún abierto. Caio desenvolvió despacio, sin decir nada. Se enrolló la bufanda dos veces y se quedó mirándola.","«Está torcida», confesó Marta, riendo. «Está perfecta», respondió él. Y la ayudó a acomodar la lana en su propio cuello, como si fuera ella quien necesitara cuidado."]},
+  {"heading": "El día en que desapareció", "paragraphs": ["Una semana después, Caio volvió del trabajo sin la bufanda. La había olvidado en el autobús. Se quedó mudo en la puerta, con cara de haber perdido un pedazo del día. Marta dijo que no pasaba nada, que haría otra. Pero él ya estaba cogiendo el abrigo de nuevo.","Pasó dos horas recorriendo parada por parada la línea, preguntando a conductores, mirando bajo los asientos. La encontró en la terminal, doblada con cuidado por una empleada que se había fijado en el flequillo torcido."]},
+  {"heading": "Dos rojos", "paragraphs": ["Volvió ya de noche, con la bufanda al cuello y la nariz helada. Marta lo esperaba en la ventana. «Iba a hacer otra», dijo. «No quiero otra —dijo él—. Quiero esta, con el extremo torcido».","A finales de enero, Marta empezó una segunda, más pequeña, del mismo rojo. Hoy, en los días más fríos, los dos salen juntos de casa, cada uno con la suya. Aprendieron que un regalo hecho a mano vale menos por su perfección y más por las noches que alguien le dedicó."], "paragraphLink": {"before": "Para más gestos sencillos como este, mirad ", "linkText": "Pequeños gestos de cariño en pareja: 10 que llevan 5 minutos", "href": "/es/blog/pequenos-gestos-de-carino-en-pareja-10-que-llevan-5-minutos", "after": "."}}
+ ]},
+"en": {
+ "title": "The Red Scarf",
+ "excerpt": "A story about a scarf made slowly, one uneven end and the day it almost got lost on the bus.",
+ "alt": "Smiling woman adjusts the red scarf around her partner's neck at the front door on a cold day",
+ "read": "5 min read",
+ "notice": ["FICTIONAL STORY", "This story is a work of fiction. Characters and events were created for this publication."],
+ "intro": ["Marta started the scarf in October, on the nights when Caio came home late and she sat on the sofa with knitting needles and a ball of red yarn.", "She wasn't a good knitter. She had learned from videos, dropped stitches, unraveled whole rows. But red was the color Caio always admired in shop windows."],
+ "sections": [
+  {"heading": "One row a night", "paragraphs": ["She hid the work in a basket behind the bedroom door. Caio pretended not to see it. Sometimes he caught the smell of wool in the air, heard the click of the needles, and tiptoed back to the living room.","By mid-December the piece was done. One end was wider than the other and the fringe was a little crooked. Marta almost unraveled it out of embarrassment, but it was too late: it was already wrapped."]},
+  {"heading": "At the front door", "paragraphs": ["She gave it to him on an icy morning at the front door, his coat still open. Caio unwrapped it slowly, saying nothing. He wound the scarf around twice and stood there looking at her.","\"It's crooked,\" Marta confessed, laughing. \"It's perfect,\" he said. And he helped her arrange the wool around his own neck, as if she were the one who needed looking after."]},
+  {"heading": "The day it vanished", "paragraphs": ["A week later, Caio came home from work without the scarf. He had left it on the bus. He stood mute at the door, looking like he'd lost a piece of the day. Marta said it didn't matter, she'd make another. But he was already reaching for his coat again.","He spent two hours going stop by stop along the route, asking drivers, checking under seats. He found it at the terminal, folded with care by an employee who had noticed the crooked fringe."]},
+  {"heading": "Two reds", "paragraphs": ["He came back after dark, the scarf at his neck and his nose frozen. Marta was waiting at the window. \"I was going to make another,\" she said. \"I don't want another,\" he said. \"I want this one, with the crooked end.\"","At the end of January, Marta started a second, smaller one in the same red. Today, on the coldest days, the two leave the house together, each wearing their own. They learned that a handmade gift is worth less for its perfection and more for the evenings someone gave to it."], "paragraphLink": {"before": "For more simple gestures like this one, see ", "linkText": "Small acts of affection for couples: 10 that take 5 minutes", "href": "/en/blog/small-acts-of-affection-for-couples-10-that-take-5-minutes", "after": "."}}
+ ]}
+}
