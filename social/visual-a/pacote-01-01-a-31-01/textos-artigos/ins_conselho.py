@@ -22,9 +22,16 @@ im.crop((0,yoff,w,yoff+ch)).resize((1500,900),Image.LANCZOS).save(f"public/image
 img=f"/images/blog/{A['img']}.webp"
 cats=A.get("cat",["CONSELHO DA SEMANA","CONSEJO SEMANAL","TIP OF THE WEEK"])
 series="CONSELHO DA SEMANA" if A["kind"]=="conselho" else None
+conto=A["kind"]=="conto"
+if conto: cats=["CONTOS","CUENTOS","STORIES"]
 for lang,path,cat,date in (("pt","app/blog/posts.ts",cats[0],A["pt_date"]),("es","app/es/blog/parts/part-B.ts",cats[1],A["es_date"]),("en","app/en/blog/parts/part-F.ts",cats[2],A["en_date"])):
-    t=A[lang]; d={"slug":A[lang+"_slug"],"title":t["title"],"seoTitle":t["seo"],"excerpt":t["excerpt"],"category":cat}
+    t=A[lang]; d={"slug":A[lang+"_slug"],"title":t["title"]}
+    if not conto: d["seoTitle"]=t["seo"]
+    d["excerpt"]=t["excerpt"]; d["category"]=cat
     if series: d["series"]=series
+    if conto:
+        d["series"]="CONTOS"
+        d["contentNotice"]={"label":"CONTO FICT\u00cdCIO","text":"Esta hist\u00f3ria \u00e9 uma obra de fic\u00e7\u00e3o. Personagens e acontecimentos foram criados para esta publica\u00e7\u00e3o."} if lang=="pt" else {"label":t["notice"][0],"text":t["notice"][1]}
     d.update(image=img,imageAlt=t["alt"],published=date,publishedIso=A["iso"],readTime=t["read"])
     if lang!="pt": d["translationOf"]=A["pt_slug"]
     d.update(intro=t["intro"],sections=t["sections"]); ins(path,obj(d))

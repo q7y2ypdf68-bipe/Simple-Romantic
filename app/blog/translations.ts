@@ -56,6 +56,12 @@ export const articleTranslations = [
   { pt: "conto-o-cachecol-vermelho", es: "cuento-la-bufanda-roja", en: "story-the-red-scarf" },
   { pt: "conselho-da-semana-uma-meta-pequena-para-janeiro", es: "consejo-semanal-una-meta-pequena-para-enero", en: "weekly-tip-one-small-goal-for-january" },
   { pt: "conselho-da-semana-falem-de-dinheiro-sem-brigar", es: "consejo-semanal-hablad-de-dinero-sin-discutir", en: "weekly-tip-talk-about-money-without-fighting" },
+  { pt: "conselho-da-semana-criem-um-ritual-de-inverno", es: "consejo-semanal-crear-un-ritual-de-invierno", en: "weekly-tip-create-a-winter-ritual" },
+  { pt: "conselho-da-semana-elogiem-por-escrito", es: "consejo-semanal-elogiad-por-escrito", en: "weekly-tip-compliment-each-other-in-writing" },
+  { pt: "conto-a-sopa-de-domingo", es: "cuento-la-sopa-del-domingo", en: "story-the-sunday-soup" },
+  { pt: "conto-o-guarda-chuva-para-dois", es: "cuento-el-paraguas-para-dos", en: "story-the-umbrella-for-two" },
+  { pt: "conto-o-mapa-na-parede", es: "cuento-el-mapa-en-la-pared", en: "story-the-map-on-the-wall" },
+  { pt: "sao-valentim-em-casal-12-ideias-simples-e-baratas", es: "san-valentin-en-pareja-12-ideas-sencillas-y-economicas", en: "valentines-day-for-couples-12-simple-budget-ideas" },
 ] as const;
 
 type Lang = "pt" | "es" | "en";
