@@ -1879,7 +1879,7 @@ export const blogPosts: BlogPost[] = [
     published: "21 de janeiro de 2027",
     publishedIso: "2027-01-21",
     readTime: "6 min de leitura",
-    intro: ["No Dia de São Valentim os restaurantes enchem, os preços sobem e a pressão também. Mas uma data bonita não precisa de uma conta grande.", "Estas doze ideias custam pouco, cabem em qualquer rotina e servem para quem tem muito ou pouco tempo."],
+    intro: ["No Dia de São Valentim os restaurantes enchem, os preços sobem e a pressão também. Mas uma data bonita não precisa de uma conta grande.", "Estas doze ideias custam pouco, cabem em qualquer rotina e servem para quem tem muito ou pouco tempo.", "Em Portugal e em muitos países o Dia de São Valentim é a 14 de fevereiro. No Brasil, o Dia dos Namorados é a 12 de junho: as ideias valem igual, é só escolher a sua data."],
     sections: [
       {"heading": "Para ficar em casa", "items": ["Um jantar a dois com a mesa posta como em restaurante: toalha, vela e uma playlist.", "Cozinhar juntos um prato que nunca fizeram.", "Uma noite de cinema com os filmes de que cada um mais gosta, em ordem de escolha.", "Um cartão feito à mão, com uma lembrança do ano e um elogio novo."]},
       {"heading": "Para sair sem gastar muito", "items": ["Um passeio ao pôr do sol e um chocolate quente num banco com vista.", "Uma visita a um museu ou jardim em dia de entrada livre.", "Um piquenique de inverno, com manta, garrafa térmica e sanduíches.", "Uma caminhada pelo lugar onde vocês se conheceram, com uma foto nova no mesmo ponto."]},
