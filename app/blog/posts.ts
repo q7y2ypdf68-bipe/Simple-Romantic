@@ -1748,6 +1748,26 @@ export const blogPosts: BlogPost[] = [
       {"heading": "O pequeno compromisso da semana", "paragraphs": ["Escolham a meta hoje, escrevam num papel e colem na geladeira. No fim do mês, conversem sobre como foi, sem cobrança."], "paragraphLink": {"before": "Para mais ideias leves para o ano, veja as ", "linkText": "promessas de Ano Novo para casais", "href": "/blog/promessas-de-ano-novo-para-casais-12-ideias-leves", "after": "."}},
     ],
   },
+  {
+    slug: "conselho-da-semana-falem-de-dinheiro-sem-brigar",
+    title: "Conselho da semana: falem de dinheiro sem brigar",
+    seoTitle: "Como conversar sobre dinheiro em casal sem discussão",
+    excerpt: "Uma conversa curta, marcada e sem culpados sobre as contas do mês pode trazer mais tranquilidade do que meses de silêncio.",
+    category: "CONSELHO DA SEMANA",
+    series: "CONSELHO DA SEMANA",
+    image: "/images/blog/62-conselho-dinheiro.webp",
+    imageAlt: "Casal à mesa com um caderno, uma calculadora e duas canecas, conversando com calma",
+    published: "12 de janeiro de 2027",
+    publishedIso: "2027-01-12",
+    readTime: "3 min de leitura",
+    intro: ["Depois das festas, as contas chegam. E dinheiro é um dos assuntos que mais geram tensão entre casais, quase nunca pelo valor, quase sempre pela forma de falar.", "O conselho desta terça-feira é simples: marquem uma conversa curta, num dia calmo, e falem de dinheiro sem procurar culpados."],
+    sections: [
+      {"heading": "Antes de começar", "items": ["Marquem hora e duração: vinte minutos bastam.", "Escolham um momento calmo, não depois de um dia difícil.", "Cada um separa o que quer dizer em uma ou duas frases."]},
+      {"heading": "Como conduzir", "items": ["Comecem pelo que está bem, por menor que seja.", "Usem \"eu sinto\" e \"eu preciso\", em vez de \"você sempre\".", "Olhem os números juntos, sem defender ninguém.", "Terminem com um combinado pequeno e concreto."]},
+      {"heading": "Se a conversa esquentar", "paragraphs": ["Façam uma pausa de dez minutos e voltem. Não é fraqueza, é cuidado com a conversa. Lembrem que o adversário é a conta, e não o outro."]},
+      {"heading": "O pequeno compromisso da semana", "paragraphs": ["Marquem os vinte minutos ainda esta semana e combinem uma única coisa, como anotar os gastos do mês ou decidir um valor para imprevistos."], "paragraphLink": {"before": "Para conversas mais leves entre os dois, veja ", "linkText": "perguntas para casais conversarem", "href": "/blog/perguntas-para-casais-conversarem", "after": "."}},
+    ],
+  },
 ];
 
 export function getPost(slug: string) {

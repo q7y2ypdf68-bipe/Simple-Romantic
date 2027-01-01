@@ -1,0 +1,32 @@
+[
+ {
+  "id": "conselho-12-01",
+  "foto": "social/fotos-janeiro/capa-conselho-12.jpg",
+  "pos": "50% 25%",
+  "kicker": "Conselho da semana",
+  "titulo": "Falem de dinheiro <em>sem brigar</em>",
+  "slides": [
+   {
+    "k": "Passo 1",
+    "t": "Marquem <em>vinte minutos</em>, num momento calmo",
+    "s": "Nada de conversar depois de um dia difícil."
+   },
+   {
+    "k": "Passo 2",
+    "t": "Usem <em>\"eu sinto\"</em> em vez de \"você sempre\"",
+    "s": "Olhem os números juntos, sem defender ninguém."
+   },
+   {
+    "k": "Passo 3",
+    "t": "Terminem com <em>um combinado</em> pequeno",
+    "s": "Se esquentar, pausa de dez minutos. O adversário é a conta, não o outro."
+   }
+  ],
+  "cta": {
+   "k": "Conselho da semana",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Três minutos de leitura, com um roteiro simples.",
+   "botao": "Link na bio"
+  }
+ }
+]

@@ -55,6 +55,7 @@ export const articleTranslations = [
   { pt: "conto-o-caderno-de-dezembro", es: "cuento-el-cuaderno-de-diciembre", en: "story-the-december-notebook" },
   { pt: "conto-o-cachecol-vermelho", es: "cuento-la-bufanda-roja", en: "story-the-red-scarf" },
   { pt: "conselho-da-semana-uma-meta-pequena-para-janeiro", es: "consejo-semanal-una-meta-pequena-para-enero", en: "weekly-tip-one-small-goal-for-january" },
+  { pt: "conselho-da-semana-falem-de-dinheiro-sem-brigar", es: "consejo-semanal-hablad-de-dinero-sin-discutir", en: "weekly-tip-talk-about-money-without-fighting" },
 ] as const;
 
 type Lang = "pt" | "es" | "en";
