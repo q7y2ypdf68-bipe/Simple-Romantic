@@ -1,0 +1,80 @@
+[
+ {
+  "id": "pin-caderno-pt",
+  "foto": "social/pins-01-01-a-31-01/fotos/caderno.jpg",
+  "pos": "50% 35%",
+  "kicker": "Conto curto",
+  "titulo": "O caderno <em>de dezembro</em>: uma linha por noite",
+  "tipos": [
+   "pin"
+  ],
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-caderno-es",
+  "foto": "social/pins-01-01-a-31-01/fotos/caderno.jpg",
+  "pos": "50% 35%",
+  "kicker": "Cuento corto",
+  "titulo": "El cuaderno <em>de diciembre</em>: una línea por noche",
+  "tipos": [
+   "pin"
+  ],
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-caderno-en",
+  "foto": "social/pins-01-01-a-31-01/fotos/caderno.jpg",
+  "pos": "50% 35%",
+  "kicker": "Short story",
+  "titulo": "The December <em>Notebook</em>: one line a night",
+  "tipos": [
+   "pin"
+  ],
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-cachecol-pt",
+  "foto": "social/pins-01-01-a-31-01/fotos/cachecol.jpg",
+  "pos": "50% 30%",
+  "kicker": "Conto curto",
+  "titulo": "O cachecol <em>vermelho</em>: um presente feito à mão",
+  "tipos": [
+   "pin"
+  ],
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-cachecol-es",
+  "foto": "social/pins-01-01-a-31-01/fotos/cachecol.jpg",
+  "pos": "50% 30%",
+  "kicker": "Cuento corto",
+  "titulo": "La bufanda <em>roja</em>: un regalo hecho a mano",
+  "tipos": [
+   "pin"
+  ],
+  "formatos": [
+   "pin"
+  ]
+ },
+ {
+  "id": "pin-cachecol-en",
+  "foto": "social/pins-01-01-a-31-01/fotos/cachecol.jpg",
+  "pos": "50% 30%",
+  "kicker": "Short story",
+  "titulo": "The Red <em>Scarf</em>: a handmade gift",
+  "tipos": [
+   "pin"
+  ],
+  "formatos": [
+   "pin"
+  ]
+ }
+]
