@@ -1,0 +1,152 @@
+[
+ {
+  "id": "conselho-19-01",
+  "foto": "social/fotos-janeiro/capa-conselho-19.jpg",
+  "pos": "50% 30%",
+  "kicker": "Conselho da semana",
+  "titulo": "Criem um <em>ritual de inverno</em> só de vocês",
+  "slides": [
+   {
+    "k": "Passo 1",
+    "t": "Escolham algo <em>pequeno</em> e repetível",
+    "s": "Um chá no mesmo horário, dez minutos na janela, uma música por noite."
+   },
+   {
+    "k": "Passo 2",
+    "t": "Hora e lugar <em>fixos</em>, sem celular",
+    "s": "Assim o ritual não depende de humor."
+   },
+   {
+    "k": "Passo 3",
+    "t": "Cumpram por <em>sete dias</em> e conversem",
+    "s": "Se um dia falhar, retomem no seguinte, sem cobrança."
+   }
+  ],
+  "cta": {
+   "k": "Conselho da semana",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Três minutos de leitura, com ideias de rituais.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "conselho-26-01",
+  "foto": "social/fotos-janeiro/capa-conselho-26.jpg",
+  "pos": "50% 35%",
+  "kicker": "Conselho da semana",
+  "titulo": "Elogiem um ao outro <em>por escrito</em>",
+  "slides": [
+   {
+    "k": "Passo 1",
+    "t": "Escolham algo <em>concreto</em>, não genérico",
+    "s": "Em vez de \"você é ótimo\", diga o que a pessoa fez."
+   },
+   {
+    "k": "Passo 2",
+    "t": "Digam o que isso <em>provoca em você</em>",
+    "s": "Duas ou três frases bastam."
+   },
+   {
+    "k": "Passo 3",
+    "t": "Deixem o bilhete <em>escondido</em>",
+    "s": "No bolso do casaco, no espelho, dentro de um livro. Sem comentar."
+   }
+  ],
+  "cta": {
+   "k": "Conselho da semana",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Três minutos de leitura, com exemplos para inspirar.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "conto-17-01",
+  "foto": "social/fotos-janeiro/capa-conto-17.jpg",
+  "pos": "50% 25%",
+  "kicker": "Conto de domingo",
+  "titulo": "A sopa <em>de domingo</em>",
+  "slides": [
+   {
+    "k": "O bilhete",
+    "t": "Uma receita escrita <em>à mão</em>",
+    "s": "\"Cozinhem juntos. Fica melhor.\""
+   },
+   {
+    "k": "A cozinha",
+    "t": "Pequena demais para dois, <em>grande</em> para conversar",
+    "s": "Esbarrões, risadas e histórias de sopas antigas."
+   },
+   {
+    "k": "O gosto",
+    "t": "Um pouco salgada, <em>diferente</em> de tudo",
+    "s": "Não por causa da receita."
+   }
+  ],
+  "cta": {
+   "k": "Conto fictício",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Cinco minutos de leitura, com final feliz.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "conto-24-01",
+  "foto": "social/fotos-janeiro/capa-conto-24.jpg",
+  "pos": "50% 30%",
+  "kicker": "Conto de domingo",
+  "titulo": "O guarda-chuva <em>para dois</em>",
+  "slides": [
+   {
+    "k": "A chuva",
+    "t": "Começou sem aviso, <em>quente e grossa</em>",
+    "s": "Doze quadras de casa e um único guarda-chuva."
+   },
+   {
+    "k": "A rua",
+    "t": "A rua ficou <em>deles</em>",
+    "s": "Atravessaram poças de propósito."
+   },
+   {
+    "k": "A volta",
+    "t": "Pelo caminho <em>mais longo</em>",
+    "s": "Nenhum dos dois sugeriu ir embora."
+   }
+  ],
+  "cta": {
+   "k": "Conto fictício",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Cinco minutos de leitura, com final feliz.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "conto-31-01",
+  "foto": "social/fotos-janeiro/capa-conto-31.jpg",
+  "pos": "50% 25%",
+  "kicker": "Conto de domingo",
+  "titulo": "O mapa <em>na parede</em>",
+  "slides": [
+   {
+    "k": "A regra",
+    "t": "Dois alfinetes, <em>duas cores</em>",
+    "s": "Cada um espeta um lugar que quer conhecer."
+   },
+   {
+    "k": "O pote",
+    "t": "Moedas do troco, <em>sem meta</em>",
+    "s": "Sem planilha e sem cobrança."
+   },
+   {
+    "k": "A viagem",
+    "t": "Três noites na cidade <em>do alfinete vermelho</em>",
+    "s": "E uma nova regra: um lugar por ano."
+   }
+  ],
+  "cta": {
+   "k": "Conto fictício",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Cinco minutos de leitura, com final feliz.",
+   "botao": "Link na bio"
+  }
+ }
+]
