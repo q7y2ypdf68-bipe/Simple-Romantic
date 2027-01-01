@@ -52,6 +52,8 @@ export const articleTranslations = [
   { pt: "reveillon-a-dois-em-casa-10-ideias-baratas", es: "nochevieja-en-pareja-en-casa-10-ideas-economicas", en: "new-years-eve-at-home-for-two-10-budget-ideas" },
   { pt: "promessas-de-ano-novo-para-casais-12-ideias-leves", es: "propositos-de-ano-nuevo-para-parejas-12-ideas-ligeras", en: "new-year-resolutions-for-couples-12-light-ideas" },
   { pt: "brinde-a-dois-ritual-da-virada-do-ano", es: "brindis-a-dos-ritual-para-recibir-el-ano", en: "toast-for-two-a-new-years-ritual" },
+  { pt: "conto-o-caderno-de-dezembro", es: "cuento-el-cuaderno-de-diciembre", en: "story-the-december-notebook" },
+  { pt: "conto-o-cachecol-vermelho", es: "cuento-la-bufanda-roja", en: "story-the-red-scarf" },
 ] as const;
 
 type Lang = "pt" | "es" | "en";
