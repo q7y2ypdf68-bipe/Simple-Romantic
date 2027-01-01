@@ -1074,7 +1074,7 @@ export const posts: BlogPost[] = [
   {
     slug: "cuento-el-paraguas-para-dos",
     title: "El paraguas para dos",
-    excerpt: "Un cuento sobre una lluvia de verano, un paraguas pequeño y un paseo que nadie quería que acabara.",
+    excerpt: "Un cuento sobre una lluvia de verano, un paraguas para los dos y un paseo que nadie quería que acabara.",
     category: "CUENTOS",
     series: "CONTOS",
     contentNotice: {"label": "CUENTO FICTICIO", "text": "Esta historia es una obra de ficción. Los personajes y los hechos han sido creados para esta publicación."},
@@ -1084,12 +1084,12 @@ export const posts: BlogPost[] = [
     publishedIso: "2027-01-24",
     readTime: "5 min de lectura",
     translationOf: "conto-o-guarda-chuva-para-dois",
-    intro: ["La lluvia empezó sin aviso, cálida y gruesa, como llueve al final de una tarde de verano. Bia y Tomé estaban a doce manzanas de casa, con un único paraguas, de esos que se llevan en el bolso y se olvidan.", "Ella lo abrió. Él miró el bolso vacío y el cielo, y se rio."],
+    intro: ["La lluvia empezó sin aviso, cálida y gruesa, como llueve al final de una tarde de verano. Bia y Tomé estaban a doce manzanas de casa, con un único paraguas, de esos grandes que se olvidan en el coche.", "Ella lo abrió. Él miró el cielo y se rio."],
     sections: [
-      {"heading": "Apretados, pero juntos", "paragraphs": ["El paraguas era pequeño para dos. Caminaron abrazados, hombro con hombro, cada uno con un trozo de lluvia resbalando por el brazo que quedó fuera.", "«Deberíamos correr», dijo Tomé. «¿Para qué? —respondió Bia—. Ya estamos mojados»."]},
+      {"heading": "Apretados, pero juntos", "paragraphs": ["El paraguas era grande, pero solo había uno. Caminaron abrazados, hombro con hombro, cada uno con un trozo de lluvia resbalando por el brazo que quedó fuera.", "«Deberíamos correr», dijo Tomé. «¿Para qué? —respondió Bia—. Ya estamos mojados»."]},
       {"heading": "La calle vacía", "paragraphs": ["La calle fue suya. Los coches pasaban despacio, la gente se refugiaba en los toldos, y ellos cruzaban los charcos a propósito.", "Tomé contó que, a los diez años, soñaba con caminar bajo la lluvia sin prisa y sin que nadie lo regañara. Bia dijo que nunca lo había hecho: siempre corría para no mojarse el pelo."]},
       {"heading": "El toldo de la panadería", "paragraphs": ["Se pararon bajo el toldo de una panadería, esperando a que amainara. Compraron dos panes calientes y se los comieron allí mismo, con las manos mojadas y el olor a tierra subiendo del asfalto.", "La lluvia amainó. Ninguno sugirió irse."]},
-      {"heading": "Doce manzanas de más", "paragraphs": ["Volvieron por el camino más largo, solo para tardar. Llegaron a casa empapados, con el paraguas torcido y la buena sensación de quien ha hecho algo sin plan.", "Desde entonces, el paraguas pequeño cuelga junto a la puerta. Cada vez que llueve, uno mira al otro y pregunta: «¿Damos la vuelta larga?»."], "paragraphLink": {"before": "Para más ideas de lluvia, mirad ", "linkText": "Citas para un día de lluvia", "href": "/es/blog/citas-para-un-dia-de-lluvia", "after": "."}},
+      {"heading": "Doce manzanas de más", "paragraphs": ["Volvieron por el camino más largo, solo para tardar. Llegaron a casa empapados, con el paraguas torcido y la buena sensación de quien ha hecho algo sin plan.", "Desde entonces, el paraguas grande cuelga junto a la puerta. Cada vez que llueve, uno mira al otro y pregunta: «¿Damos la vuelta larga?»."], "paragraphLink": {"before": "Para más ideas de lluvia, mirad ", "linkText": "Citas para un día de lluvia", "href": "/es/blog/citas-para-un-dia-de-lluvia", "after": "."}},
     ],
   },
   {

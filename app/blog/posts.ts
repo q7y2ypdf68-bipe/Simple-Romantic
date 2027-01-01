@@ -1831,7 +1831,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "conto-o-guarda-chuva-para-dois",
     title: "O guarda-chuva para dois",
-    excerpt: "Um conto sobre uma chuva de verão, um guarda-chuva grande demais e uma caminhada que ninguém queria que acabasse.",
+    excerpt: "Um conto sobre uma chuva de verão, um guarda-chuva só para os dois e uma caminhada que ninguém queria que acabasse.",
     category: "CONTOS",
     series: "CONTOS",
     contentNotice: {"label": "CONTO FICTÍCIO", "text": "Esta história é uma obra de ficção. Personagens e acontecimentos foram criados para esta publicação."},
@@ -1840,12 +1840,12 @@ export const blogPosts: BlogPost[] = [
     published: "24 de janeiro de 2027",
     publishedIso: "2027-01-24",
     readTime: "5 min de leitura",
-    intro: ["A chuva começou sem aviso, quente e grossa, como chove no fim da tarde de verão. Bia e Tomé estavam a doze quadras de casa, com uma única sombrinha, daquelas que a gente leva na bolsa e esquece.", "Ela abriu o guarda-chuva. Ele olhou para a bolsa vazia e para o céu, e riu."],
+    intro: ["A chuva começou sem aviso, quente e grossa, como chove no fim da tarde de verão. Bia e Tomé estavam a doze quadras de casa, com um único guarda-chuva, daqueles grandes, que a gente esquece no carro.", "Ela abriu o guarda-chuva. Ele olhou para o céu e riu."],
     sections: [
-      {"heading": "Apertados, mas juntos", "paragraphs": ["A sombrinha era pequena para dois. Andaram abraçados, ombros colados, cada um com um pedaço de chuva escorrendo pelo braço que ficou de fora.", "\"A gente devia correr\", disse Tomé. \"Para quê?\", respondeu Bia. \"Já estamos molhados.\""]},
+      {"heading": "Apertados, mas juntos", "paragraphs": ["O guarda-chuva era grande, mas só havia um. Andaram abraçados, ombros colados, cada um com um pedaço de chuva escorrendo pelo braço que ficou de fora.", "\"A gente devia correr\", disse Tomé. \"Para quê?\", respondeu Bia. \"Já estamos molhados.\""]},
       {"heading": "A rua vazia", "paragraphs": ["A rua ficou deles. Os carros passavam devagar, as pessoas se abrigavam nos toldos, e os dois atravessavam poças de propósito.", "Tomé contou que, aos dez anos, sonhava em caminhar na chuva sem pressa e sem bronca de ninguém. Bia disse que nunca tinha feito isso: sempre correra para não molhar o cabelo."]},
       {"heading": "O toldo da padaria", "paragraphs": ["Pararam debaixo do toldo de uma padaria, esperando a chuva diminuir. Compraram dois pães quentes e comeram ali mesmo, com as mãos molhadas e o cheiro de terra subindo do asfalto.", "A chuva diminuiu. Nenhum dos dois sugeriu ir embora."]},
-      {"heading": "Doze quadras a mais", "paragraphs": ["Voltaram pelo caminho mais longo, só para demorar. Chegaram em casa encharcados, com o guarda-chuva torto e uma sensação boa de quem fez algo sem plano.", "Desde então, o guarda-chuva pequeno ficou pendurado na porta. Sempre que chove, um olha para o outro e pergunta: \"Vamos dar a volta longa?\""], "paragraphLink": {"before": "Para mais ideias de chuva, veja ", "linkText": "Encontro romântico em dia de chuva", "href": "/blog/encontro-romantico-em-dia-de-chuva", "after": "."}},
+      {"heading": "Doze quadras a mais", "paragraphs": ["Voltaram pelo caminho mais longo, só para demorar. Chegaram em casa encharcados, com o guarda-chuva torto e uma sensação boa de quem fez algo sem plano.", "Desde então, o guarda-chuva grande ficou pendurado na porta. Sempre que chove, um olha para o outro e pergunta: \"Vamos dar a volta longa?\""], "paragraphLink": {"before": "Para mais ideias de chuva, veja ", "linkText": "Encontro romântico em dia de chuva", "href": "/blog/encontro-romantico-em-dia-de-chuva", "after": "."}},
     ],
   },
   {

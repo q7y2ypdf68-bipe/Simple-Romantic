@@ -1042,7 +1042,7 @@ export const posts: BlogPost[] = [
   {
     slug: "story-the-umbrella-for-two",
     title: "The Umbrella for Two",
-    excerpt: "A story about a summer rain, a too-small umbrella and a walk nobody wanted to end.",
+    excerpt: "A story about a summer rain, a single umbrella and a walk nobody wanted to end.",
     category: "STORIES",
     series: "CONTOS",
     contentNotice: {"label": "FICTIONAL STORY", "text": "This story is a work of fiction. Characters and events were created for this publication."},
@@ -1052,12 +1052,12 @@ export const posts: BlogPost[] = [
     publishedIso: "2027-01-24",
     readTime: "5 min read",
     translationOf: "conto-o-guarda-chuva-para-dois",
-    intro: ["The rain began without warning, warm and heavy, the way it falls at the end of a summer afternoon. Bia and Tomé were twelve blocks from home with a single umbrella, the kind you carry in a bag and forget.", "She opened it. He looked at the empty bag and at the sky, and laughed."],
+    intro: ["The rain began without warning, warm and heavy, the way it falls at the end of a summer afternoon. Bia and Tomé were twelve blocks from home with a single umbrella, the big kind you forget in the car.", "She opened it. He looked at the sky and laughed."],
     sections: [
-      {"heading": "Squeezed, but together", "paragraphs": ["The umbrella was small for two. They walked arm in arm, shoulders pressed, each with a strip of rain running down the arm left outside.", "\"We should run,\" said Tomé. \"Why?\" said Bia. \"We're already wet.\""]},
+      {"heading": "Squeezed, but together", "paragraphs": ["The umbrella was big, but there was only one. They walked arm in arm, shoulders pressed, each with a strip of rain running down the arm left outside.", "\"We should run,\" said Tomé. \"Why?\" said Bia. \"We're already wet.\""]},
       {"heading": "The empty street", "paragraphs": ["The street became theirs. Cars passed slowly, people sheltered under awnings, and the two crossed puddles on purpose.", "Tomé said that at ten he dreamed of walking in the rain with no hurry and nobody scolding him. Bia said she never had: she'd always run to keep her hair dry."]},
       {"heading": "The bakery awning", "paragraphs": ["They stopped under a bakery awning to wait for the rain to ease. They bought two warm rolls and ate them right there, with wet hands and the smell of earth rising from the asphalt.", "The rain eased. Neither suggested leaving."]},
-      {"heading": "Twelve more blocks", "paragraphs": ["They went home the long way, just to take longer. They arrived soaked, the umbrella bent, with the good feeling of having done something unplanned.", "Since then, the small umbrella hangs by the door. Whenever it rains, one looks at the other and asks: \"Shall we take the long way?\""], "paragraphLink": {"before": "For more rainy-day ideas, see ", "linkText": "Rainy-day romantic date", "href": "/en/blog/rainy-day-romantic-date", "after": "."}},
+      {"heading": "Twelve more blocks", "paragraphs": ["They went home the long way, just to take longer. They arrived soaked, the umbrella bent, with the good feeling of having done something unplanned.", "Since then, the big umbrella hangs by the door. Whenever it rains, one looks at the other and asks: \"Shall we take the long way?\""], "paragraphLink": {"before": "For more rainy-day ideas, see ", "linkText": "Rainy-day romantic date", "href": "/en/blog/rainy-day-romantic-date", "after": "."}},
     ],
   },
   {
