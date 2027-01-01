@@ -1,0 +1,62 @@
+[
+ {
+  "id": "conto-03-01",
+  "foto": "social/fotos-dez/casal-conto-03-01.jpg",
+  "pos": "50% 60%",
+  "kicker": "Conto de domingo",
+  "titulo": "O caderno <em>de dezembro</em>",
+  "slides": [
+   {
+    "k": "A regra",
+    "t": "Uma linha por noite, <em>cada um</em>",
+    "s": "O outro só podia ler no último dia do ano."
+   },
+   {
+    "k": "Dezembro",
+    "t": "Teve dia difícil, teve dia <em>de riso</em>",
+    "s": "Mas o caderno esperava toda noite."
+   },
+   {
+    "k": "31 de dezembro",
+    "t": "Releram tudo <em>lado a lado</em>",
+    "s": "Em cada página, uma pequena ternura."
+   }
+  ],
+  "cta": {
+   "k": "Conto fictício",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Cinco minutos de leitura, com final feliz.",
+   "botao": "Link na bio"
+  }
+ },
+ {
+  "id": "conto-10-01",
+  "foto": "social/fotos-dez/casal-conto-10-01.jpg",
+  "pos": "50% 40%",
+  "kicker": "Conto de domingo",
+  "titulo": "O cachecol <em>vermelho</em>",
+  "slides": [
+   {
+    "k": "Uma fileira por noite",
+    "t": "Ela tricotou <em>às escondidas</em>",
+    "s": "Uma ponta ficou mais larga que a outra."
+   },
+   {
+    "k": "O presente",
+    "t": "\"Está torto\", disse ela. <em>\"Está perfeito\"</em>",
+    "s": "Ele enrolou duas voltas e não disse mais nada."
+   },
+   {
+    "k": "O dia em que sumiu",
+    "t": "Ele percorreu a linha <em>para reencontrá-lo</em>",
+    "s": "\"Não quero outro. Quero esse.\""
+   }
+  ],
+  "cta": {
+   "k": "Conto fictício",
+   "t": "Leia <em>completo</em> no site",
+   "s": "Cinco minutos de leitura, com final feliz.",
+   "botao": "Link na bio"
+  }
+ }
+]
